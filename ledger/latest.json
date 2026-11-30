@@ -1,11 +1,11 @@
 {
   "catalysts_found": 3407,
-  "catalysts_in_window": 262,
+  "catalysts_in_window": 261,
   "dry_run": true,
   "fatal_error": null,
-  "finished_at": "2026-11-29T08:03:06.115332+00:00",
+  "finished_at": "2026-11-30T09:10:44.968717+00:00",
   "healthy": true,
-  "run_id": "2026-11-29-3edf32e2",
+  "run_id": "2026-11-30-1a768448",
   "signals": [
     {
       "catalyst": {
@@ -34,7 +34,7 @@
         ],
         "phase_label": "PHASE3",
         "provenance": {
-          "retrieved_at": "2026-11-29T08:03:03.738198+00:00",
+          "retrieved_at": "2026-11-30T09:10:39.988454+00:00",
           "source": "clinicaltrials.gov",
           "url": "https://clinicaltrials.gov/study/NCT06799247"
         },
@@ -53,7 +53,7 @@
       "decision": "no_action",
       "entry_price": null,
       "exit_by": "2026-12-25",
-      "generated_at": "2026-11-29T08:03:05.938930+00:00",
+      "generated_at": "2026-11-30T09:10:44.506723+00:00",
       "position_value": null,
       "quantity": null,
       "reason": "Passed timing and dilution screens, but no price source is wired up, so position size cannot be computed. Review manually.",
@@ -61,12 +61,12 @@
         {
           "detail": {
             "date_is_estimated": true,
-            "days_to_catalyst": 31,
+            "days_to_catalyst": 30,
             "event_date": "2026-12-30"
           },
           "name": "catalyst_window",
           "passed": true,
-          "reason": "In the entry window at T-31"
+          "reason": "In the entry window at T-30"
         },
         {
           "detail": {
@@ -163,7 +163,7 @@
         ],
         "phase_label": "PHASE3",
         "provenance": {
-          "retrieved_at": "2026-11-29T08:03:01.784474+00:00",
+          "retrieved_at": "2026-11-30T09:10:35.912065+00:00",
           "source": "clinicaltrials.gov",
           "url": "https://clinicaltrials.gov/study/NCT04639986"
         },
@@ -182,7 +182,7 @@
       "decision": "no_action",
       "entry_price": null,
       "exit_by": "2026-12-26",
-      "generated_at": "2026-11-29T08:03:06.048271+00:00",
+      "generated_at": "2026-11-30T09:10:44.899564+00:00",
       "position_value": null,
       "quantity": null,
       "reason": "Passed timing and dilution screens, but no price source is wired up, so position size cannot be computed. Review manually.",
@@ -190,12 +190,12 @@
         {
           "detail": {
             "date_is_estimated": true,
-            "days_to_catalyst": 32,
+            "days_to_catalyst": 31,
             "event_date": "2026-12-31"
           },
           "name": "catalyst_window",
           "passed": true,
-          "reason": "In the entry window at T-32"
+          "reason": "In the entry window at T-31"
         },
         {
           "detail": {
@@ -291,7 +291,7 @@
         ],
         "phase_label": "PHASE3",
         "provenance": {
-          "retrieved_at": "2026-11-29T08:03:02.088973+00:00",
+          "retrieved_at": "2026-11-30T09:10:36.527311+00:00",
           "source": "clinicaltrials.gov",
           "url": "https://clinicaltrials.gov/study/NCT06972264"
         },
@@ -310,7 +310,7 @@
       "decision": "no_action",
       "entry_price": null,
       "exit_by": "2026-12-26",
-      "generated_at": "2026-11-29T08:03:06.115318+00:00",
+      "generated_at": "2026-11-30T09:10:44.968641+00:00",
       "position_value": null,
       "quantity": null,
       "reason": "Passed timing and dilution screens, but no price source is wired up, so position size cannot be computed. Review manually.",
@@ -318,12 +318,12 @@
         {
           "detail": {
             "date_is_estimated": true,
-            "days_to_catalyst": 32,
+            "days_to_catalyst": 31,
             "event_date": "2026-12-31"
           },
           "name": "catalyst_window",
           "passed": true,
-          "reason": "In the entry window at T-32"
+          "reason": "In the entry window at T-31"
         },
         {
           "detail": {
@@ -390,49 +390,29 @@
   ],
   "sources": [
     {
-      "elapsed_ms": 3978,
+      "elapsed_ms": 8468,
       "error": null,
       "name": "clinicaltrials.gov",
       "ok": true,
       "records": 3536
     },
     {
-      "elapsed_ms": 72,
+      "elapsed_ms": 115,
       "error": null,
       "name": "sec.company_tickers",
       "ok": true,
       "records": 6512
     },
     {
-      "elapsed_ms": 376,
+      "elapsed_ms": 704,
       "error": null,
       "name": "sec.companyfacts",
       "ok": true,
       "records": 3
     }
   ],
-  "started_at": "2026-11-29T08:03:01.683331+00:00",
+  "started_at": "2026-11-30T09:10:35.676735+00:00",
   "vetoes": [
-    {
-      "detail": {
-        "sponsor": "Centre Hospitalier Departemental Vendee",
-        "sponsor_class": "OTHER"
-      },
-      "external_id": "NCT06376981",
-      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
-      "screen": "sponsor_class",
-      "sponsor": "Centre Hospitalier Departemental Vendee"
-    },
-    {
-      "detail": {
-        "sponsor": "Universidad Cat\u00f3lica San Antonio de Murcia",
-        "sponsor_class": "OTHER"
-      },
-      "external_id": "NCT06512818",
-      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
-      "screen": "sponsor_class",
-      "sponsor": "Universidad Cat\u00f3lica San Antonio de Murcia"
-    },
     {
       "detail": {
         "allocation": "NA",
