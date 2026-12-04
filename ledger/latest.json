@@ -1,141 +1,12 @@
 {
-  "catalysts_found": 3374,
-  "catalysts_in_window": 336,
+  "catalysts_found": 3411,
+  "catalysts_in_window": 317,
   "dry_run": true,
   "fatal_error": null,
-  "finished_at": "2026-12-02T22:10:39.813620+00:00",
+  "finished_at": "2026-12-04T01:33:36.373831+00:00",
   "healthy": true,
-  "run_id": "2026-12-02-d10c5b2f",
+  "run_id": "2026-12-04-fe62acce",
   "signals": [
-    {
-      "catalyst": {
-        "cik": "0000078003",
-        "conditions": [
-          "Chronic Spontaneous Urticaria"
-        ],
-        "date_is_estimated": true,
-        "design": {
-          "allocation": "RANDOMIZED",
-          "enrollment": 200,
-          "enrollment_is_estimated": true,
-          "masking": "QUADRUPLE",
-          "primary_purpose": "TREATMENT"
-        },
-        "event_date": "2026-12-25",
-        "event_type": "phase_2_completion",
-        "external_id": "NCT07219615",
-        "intervention_names": [
-          "Ritlecitinib 50 mg",
-          "Ritlecitinib 100 mg",
-          "Placebo - 50 mg",
-          "Placebo - 100 mg"
-        ],
-        "intervention_types": [
-          "DRUG",
-          "DRUG",
-          "DRUG",
-          "DRUG"
-        ],
-        "phase_label": "PHASE2",
-        "provenance": {
-          "retrieved_at": "2026-12-02T22:10:35.213826+00:00",
-          "source": "clinicaltrials.gov",
-          "url": "https://clinicaltrials.gov/study/NCT07219615"
-        },
-        "sponsor": "Pfizer",
-        "sponsor_class": "INDUSTRY",
-        "ticker": "PFE",
-        "title": "A Study to Learn About Ritlecitinib for the Potential Treatment of Chronic Spontaneous Urticaria in Adults."
-      },
-      "caveats": [
-        "Primary completion date is when data collection ends, not when results are announced. The real catalyst may land weeks later.",
-        "Exit before the readout. A failed trial gaps 40-70% pre-market and a stop order will not protect you.",
-        "Event date is the sponsor's estimate and can move without notice.",
-        "Market cap unknown, so materiality was not checked. Confirm this readout is large relative to the company before acting.",
-        "Base rates - Phase 2 to Phase 3: 29% (UNVERIFIED); All indications, Phase 1 to approval: 8% (UNVERIFIED). These are unverified approximations shown for context only; they do not affect sizing or selection."
-      ],
-      "decision": "no_action",
-      "entry_price": null,
-      "exit_by": "2026-12-20",
-      "generated_at": "2026-12-02T22:10:38.502207+00:00",
-      "position_value": null,
-      "quantity": null,
-      "reason": "Passed timing and dilution screens, but no price source is wired up, so position size cannot be computed. Review manually.",
-      "screens": [
-        {
-          "detail": {
-            "date_is_estimated": true,
-            "days_to_catalyst": 23,
-            "event_date": "2026-12-25"
-          },
-          "name": "catalyst_window",
-          "passed": true,
-          "reason": "In the entry window at T-23"
-        },
-        {
-          "detail": {
-            "sponsor": "Pfizer",
-            "sponsor_class": "INDUSTRY"
-          },
-          "name": "sponsor_class",
-          "passed": true,
-          "reason": "Industry-sponsored"
-        },
-        {
-          "detail": {
-            "intervention_types": [
-              "DRUG",
-              "DRUG",
-              "DRUG",
-              "DRUG"
-            ],
-            "tradeable_types": [
-              "DRUG"
-            ]
-          },
-          "name": "intervention_type",
-          "passed": true,
-          "reason": "Tradeable intervention: DRUG"
-        },
-        {
-          "detail": {
-            "allocation": "RANDOMIZED",
-            "enrollment": 200,
-            "enrollment_is_estimated": true,
-            "masking": "QUADRUPLE",
-            "min_enrollment": 100,
-            "primary_purpose": "TREATMENT"
-          },
-          "name": "trial_quality",
-          "passed": true,
-          "reason": "Enrollment 200 clears the 100 floor (randomised, masked)"
-        },
-        {
-          "detail": {
-            "cash_usd": 1824000000.0,
-            "cik": "0000078003",
-            "note": "operating cash flow non-negative",
-            "quarterly_burn_usd": -2615000000.0,
-            "runway_months": "infinite",
-            "source": "sec.companyfacts"
-          },
-          "name": "dilution",
-          "passed": true,
-          "reason": "Operating cash flow is non-negative; no near-term dilution pressure"
-        },
-        {
-          "detail": {
-            "market_cap_usd": null,
-            "max_market_cap_usd": 10000000000.0
-          },
-          "name": "materiality",
-          "passed": true,
-          "reason": "Market cap unavailable (no price source wired), so materiality could not be assessed. A readout at a large-cap sponsor may not move the stock."
-        }
-      ],
-      "stop_loss": null,
-      "ticker": "PFE"
-    },
     {
       "catalyst": {
         "cik": "0000872589",
@@ -161,7 +32,7 @@
         ],
         "phase_label": "PHASE2",
         "provenance": {
-          "retrieved_at": "2026-12-02T22:10:35.212961+00:00",
+          "retrieved_at": "2026-12-04T01:33:32.427734+00:00",
           "source": "clinicaltrials.gov",
           "url": "https://clinicaltrials.gov/study/NCT07477704"
         },
@@ -180,7 +51,7 @@
       "decision": "no_action",
       "entry_price": null,
       "exit_by": "2026-12-24",
-      "generated_at": "2026-12-02T22:10:38.914446+00:00",
+      "generated_at": "2026-12-04T01:33:35.763913+00:00",
       "position_value": null,
       "quantity": null,
       "reason": "Passed timing and dilution screens, but no price source is wired up, so position size cannot be computed. Review manually.",
@@ -188,12 +59,12 @@
         {
           "detail": {
             "date_is_estimated": true,
-            "days_to_catalyst": 27,
+            "days_to_catalyst": 25,
             "event_date": "2026-12-29"
           },
           "name": "catalyst_window",
           "passed": true,
-          "reason": "In the entry window at T-27"
+          "reason": "In the entry window at T-25"
         },
         {
           "detail": {
@@ -258,51 +129,53 @@
     },
     {
       "catalyst": {
-        "cik": "0001453687",
+        "cik": "0001390478",
         "conditions": [
-          "Myasthaenia Gravis"
+          "Hematologic Malignancies"
         ],
         "date_is_estimated": true,
         "design": {
           "allocation": "RANDOMIZED",
-          "enrollment": 128,
-          "enrollment_is_estimated": false,
-          "masking": "QUADRUPLE",
+          "enrollment": 160,
+          "enrollment_is_estimated": true,
+          "masking": "NONE",
           "primary_purpose": "TREATMENT"
         },
         "event_date": "2026-12-30",
-        "event_type": "phase_3_completion",
-        "external_id": "NCT06799247",
+        "event_type": "phase_2_completion",
+        "external_id": "NCT04588922",
         "intervention_names": [
-          "Decartes-08",
-          "Placebo Drug"
+          "SLS009",
+          "venetoclax",
+          "azacitidine"
         ],
         "intervention_types": [
-          "BIOLOGICAL",
-          "OTHER"
+          "DRUG",
+          "DRUG",
+          "DRUG"
         ],
-        "phase_label": "PHASE3",
+        "phase_label": "PHASE2",
         "provenance": {
-          "retrieved_at": "2026-12-02T22:10:31.612497+00:00",
+          "retrieved_at": "2026-12-04T01:33:33.149402+00:00",
           "source": "clinicaltrials.gov",
-          "url": "https://clinicaltrials.gov/study/NCT06799247"
+          "url": "https://clinicaltrials.gov/study/NCT04588922"
         },
-        "sponsor": "Cartesian Therapeutics",
+        "sponsor": "Sellas Life Sciences Group",
         "sponsor_class": "INDUSTRY",
-        "ticker": "RNAC",
-        "title": "Investigating an mRNA CAR T-cell Therapy, Known as Descartes-08, as a Potential Approach to Treat Myasthenia Gravis"
+        "ticker": "SLS",
+        "title": "Study of SLS009 (Formerly GFH009) a Potent Highly Selective CDK9 Inhibitor in Patients With Hematologic Malignancies and High-Risk Newly Diagnosed AML"
       },
       "caveats": [
         "Primary completion date is when data collection ends, not when results are announced. The real catalyst may land weeks later.",
         "Exit before the readout. A failed trial gaps 40-70% pre-market and a stop order will not protect you.",
         "Event date is the sponsor's estimate and can move without notice.",
         "Market cap unknown, so materiality was not checked. Confirm this readout is large relative to the company before acting.",
-        "Base rates - Phase 3 to filing: 58% (UNVERIFIED); All indications, Phase 1 to approval: 8% (UNVERIFIED). These are unverified approximations shown for context only; they do not affect sizing or selection."
+        "Base rates - Phase 2 to Phase 3: 29% (UNVERIFIED); All indications, Phase 1 to approval: 8% (UNVERIFIED). These are unverified approximations shown for context only; they do not affect sizing or selection."
       ],
       "decision": "no_action",
       "entry_price": null,
       "exit_by": "2026-12-25",
-      "generated_at": "2026-12-02T22:10:39.813599+00:00",
+      "generated_at": "2026-12-04T01:33:36.101139+00:00",
       "position_value": null,
       "quantity": null,
       "reason": "Passed timing and dilution screens, but no price source is wired up, so position size cannot be computed. Review manually.",
@@ -310,16 +183,16 @@
         {
           "detail": {
             "date_is_estimated": true,
-            "days_to_catalyst": 28,
+            "days_to_catalyst": 26,
             "event_date": "2026-12-30"
           },
           "name": "catalyst_window",
           "passed": true,
-          "reason": "In the entry window at T-28"
+          "reason": "In the entry window at T-26"
         },
         {
           "detail": {
-            "sponsor": "Cartesian Therapeutics",
+            "sponsor": "Sellas Life Sciences Group",
             "sponsor_class": "INDUSTRY"
           },
           "name": "sponsor_class",
@@ -329,42 +202,43 @@
         {
           "detail": {
             "intervention_types": [
-              "BIOLOGICAL",
-              "OTHER"
+              "DRUG",
+              "DRUG",
+              "DRUG"
             ],
             "tradeable_types": [
-              "BIOLOGICAL"
+              "DRUG"
             ]
           },
           "name": "intervention_type",
           "passed": true,
-          "reason": "Tradeable intervention: BIOLOGICAL"
+          "reason": "Tradeable intervention: DRUG"
         },
         {
           "detail": {
             "allocation": "RANDOMIZED",
-            "enrollment": 128,
-            "enrollment_is_estimated": false,
-            "masking": "QUADRUPLE",
+            "enrollment": 160,
+            "enrollment_is_estimated": true,
+            "masking": "NONE",
             "min_enrollment": 100,
             "primary_purpose": "TREATMENT"
           },
           "name": "trial_quality",
           "passed": true,
-          "reason": "Enrollment 128 clears the 100 floor (randomised, masked)"
+          "reason": "Enrollment 160 clears the 100 floor (open-label)"
         },
         {
           "detail": {
-            "cash_usd": 122975000.0,
-            "cik": "0001453687",
+            "cash_usd": 134711000.0,
+            "cik": "0001390478",
             "note": "",
-            "quarterly_burn_usd": 22135000.0,
-            "runway_months": 16.7,
+            "quarterly_burn_usd": 8846000.0,
+            "runway_months": 45.7,
             "source": "sec.companyfacts"
           },
           "name": "dilution",
           "passed": true,
-          "reason": "Cash runway 16.7 months clears the 6-month floor"
+          "reason": "Cash runway 45.7 months clears the 6-month floor"
         },
         {
           "detail": {
@@ -377,97 +251,166 @@
         }
       ],
       "stop_loss": null,
-      "ticker": "RNAC"
+      "ticker": "SLS"
+    },
+    {
+      "catalyst": {
+        "cik": "0001551152",
+        "conditions": [
+          "Hidradenitis Suppurativa"
+        ],
+        "date_is_estimated": true,
+        "design": {
+          "allocation": "RANDOMIZED",
+          "enrollment": 1400,
+          "enrollment_is_estimated": false,
+          "masking": "TRIPLE",
+          "primary_purpose": "TREATMENT"
+        },
+        "event_date": "2026-12-31",
+        "event_type": "phase_3_completion",
+        "external_id": "NCT06468228",
+        "intervention_names": [
+          "Lutikizumab",
+          "Placebo"
+        ],
+        "intervention_types": [
+          "DRUG",
+          "DRUG"
+        ],
+        "phase_label": "PHASE3",
+        "provenance": {
+          "retrieved_at": "2026-12-04T01:33:29.023895+00:00",
+          "source": "clinicaltrials.gov",
+          "url": "https://clinicaltrials.gov/study/NCT06468228"
+        },
+        "sponsor": "AbbVie",
+        "sponsor_class": "INDUSTRY",
+        "ticker": "ABBV",
+        "title": "A Study to Assess Disease Activity and Safety of Lutikizumab in Adult and Adolescent Participants With Moderate to Severe Hidradenitis Suppurativa"
+      },
+      "caveats": [
+        "Primary completion date is when data collection ends, not when results are announced. The real catalyst may land weeks later.",
+        "Exit before the readout. A failed trial gaps 40-70% pre-market and a stop order will not protect you.",
+        "Event date is the sponsor's estimate and can move without notice.",
+        "Market cap unknown, so materiality was not checked. Confirm this readout is large relative to the company before acting.",
+        "Base rates - Phase 3 to filing: 58% (UNVERIFIED); All indications, Phase 1 to approval: 8% (UNVERIFIED). These are unverified approximations shown for context only; they do not affect sizing or selection."
+      ],
+      "decision": "no_action",
+      "entry_price": null,
+      "exit_by": "2026-12-26",
+      "generated_at": "2026-12-04T01:33:36.373810+00:00",
+      "position_value": null,
+      "quantity": null,
+      "reason": "Passed timing and dilution screens, but no price source is wired up, so position size cannot be computed. Review manually.",
+      "screens": [
+        {
+          "detail": {
+            "date_is_estimated": true,
+            "days_to_catalyst": 27,
+            "event_date": "2026-12-31"
+          },
+          "name": "catalyst_window",
+          "passed": true,
+          "reason": "In the entry window at T-27"
+        },
+        {
+          "detail": {
+            "sponsor": "AbbVie",
+            "sponsor_class": "INDUSTRY"
+          },
+          "name": "sponsor_class",
+          "passed": true,
+          "reason": "Industry-sponsored"
+        },
+        {
+          "detail": {
+            "intervention_types": [
+              "DRUG",
+              "DRUG"
+            ],
+            "tradeable_types": [
+              "DRUG"
+            ]
+          },
+          "name": "intervention_type",
+          "passed": true,
+          "reason": "Tradeable intervention: DRUG"
+        },
+        {
+          "detail": {
+            "allocation": "RANDOMIZED",
+            "enrollment": 1400,
+            "enrollment_is_estimated": false,
+            "masking": "TRIPLE",
+            "min_enrollment": 100,
+            "primary_purpose": "TREATMENT"
+          },
+          "name": "trial_quality",
+          "passed": true,
+          "reason": "Enrollment 1400 clears the 100 floor (randomised, masked)"
+        },
+        {
+          "detail": {
+            "cash_usd": 10774000000.0,
+            "cik": "0001551152",
+            "note": "operating cash flow non-negative",
+            "quarterly_burn_usd": -3829000000.0,
+            "runway_months": "infinite",
+            "source": "sec.companyfacts"
+          },
+          "name": "dilution",
+          "passed": true,
+          "reason": "Operating cash flow is non-negative; no near-term dilution pressure"
+        },
+        {
+          "detail": {
+            "market_cap_usd": null,
+            "max_market_cap_usd": 10000000000.0
+          },
+          "name": "materiality",
+          "passed": true,
+          "reason": "Market cap unavailable (no price source wired), so materiality could not be assessed. A readout at a large-cap sponsor may not move the stock."
+        }
+      ],
+      "stop_loss": null,
+      "ticker": "ABBV"
     }
   ],
   "sources": [
     {
-      "elapsed_ms": 8619,
+      "elapsed_ms": 7246,
       "error": null,
       "name": "clinicaltrials.gov",
       "ok": true,
-      "records": 3499
+      "records": 3522
     },
     {
-      "elapsed_ms": 221,
+      "elapsed_ms": 151,
       "error": null,
       "name": "sec.company_tickers",
       "ok": true,
       "records": 6492
     },
     {
-      "elapsed_ms": 1868,
+      "elapsed_ms": 756,
       "error": null,
       "name": "sec.companyfacts",
       "ok": true,
-      "records": 3
+      "records": 4
     }
   ],
-  "started_at": "2026-12-02T22:10:29.098676+00:00",
+  "started_at": "2026-12-04T01:33:28.214284+00:00",
   "vetoes": [
     {
       "detail": {
-        "sponsor": "UNICANCER",
+        "sponsor": "Tanta University",
         "sponsor_class": "OTHER"
       },
-      "external_id": "NCT03774732",
+      "external_id": "NCT07655817",
       "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
       "screen": "sponsor_class",
-      "sponsor": "UNICANCER"
-    },
-    {
-      "detail": {
-        "sponsor": "Ruth O'Regan",
-        "sponsor_class": "OTHER"
-      },
-      "external_id": "NCT04886531",
-      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
-      "screen": "sponsor_class",
-      "sponsor": "Ruth O'Regan"
-    },
-    {
-      "detail": {
-        "allocation": "RANDOMIZED",
-        "enrollment": 30,
-        "enrollment_is_estimated": true,
-        "masking": "QUADRUPLE",
-        "min_enrollment": 100,
-        "primary_purpose": "OTHER"
-      },
-      "external_id": "NCT07625670",
-      "reason": "Enrollment 30 is below the 100-patient floor for a registrational-scale readout.",
-      "screen": "trial_quality",
-      "sponsor": "Colgate Palmolive"
-    },
-    {
-      "detail": {
-        "sponsor": "Zhujiang Hospital",
-        "sponsor_class": "OTHER"
-      },
-      "external_id": "NCT07534033",
-      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
-      "screen": "sponsor_class",
-      "sponsor": "Zhujiang Hospital"
-    },
-    {
-      "detail": {
-        "allocation": "RANDOMIZED",
-        "enrollment": 84,
-        "enrollment_is_estimated": true,
-        "masking": "QUADRUPLE",
-        "min_enrollment": 100,
-        "primary_purpose": "TREATMENT"
-      },
-      "external_id": "NCT06500702",
-      "reason": "Enrollment 84 is below the 100-patient floor for a registrational-scale readout.",
-      "screen": "trial_quality",
-      "sponsor": "Sanofi"
-    },
-    {
-      "external_id": "NCT06008119",
-      "reason": "Sponsor name did not resolve to a listed ticker (private, subsidiary, foreign, or renamed)",
-      "screen": "ticker_resolution",
-      "sponsor": "Shanghai Kechow Pharma, Inc."
+      "sponsor": "Tanta University"
     },
     {
       "external_id": "NCT05653453",
@@ -482,6 +425,12 @@
       "sponsor": "GlaxoSmithKline"
     },
     {
+      "external_id": "NCT04498117",
+      "reason": "Sponsor name did not resolve to a listed ticker (private, subsidiary, foreign, or renamed)",
+      "screen": "ticker_resolution",
+      "sponsor": "CanariaBio Inc."
+    },
+    {
       "detail": {
         "sponsor": "Khyber Medical College, Peshawar",
         "sponsor_class": "OTHER"
@@ -492,89 +441,54 @@
       "sponsor": "Khyber Medical College, Peshawar"
     },
     {
-      "external_id": "NCT04498117",
-      "reason": "Sponsor name did not resolve to a listed ticker (private, subsidiary, foreign, or renamed)",
-      "screen": "ticker_resolution",
-      "sponsor": "CanariaBio Inc."
-    },
-    {
-      "external_id": "NCT07503886",
-      "reason": "Sponsor name did not resolve to a listed ticker (private, subsidiary, foreign, or renamed)",
-      "screen": "ticker_resolution",
-      "sponsor": "Domp\u00e9 Farmaceutici S.p.A"
-    },
-    {
       "detail": {
-        "sponsor": "Medical University of South Carolina",
+        "sponsor": "Ain Shams University",
         "sponsor_class": "OTHER"
       },
-      "external_id": "NCT07226076",
+      "external_id": "NCT07736495",
       "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
       "screen": "sponsor_class",
-      "sponsor": "Medical University of South Carolina"
+      "sponsor": "Ain Shams University"
     },
     {
       "detail": {
-        "sponsor": "University of Chicago",
-        "sponsor_class": "OTHER"
-      },
-      "external_id": "NCT03729804",
-      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
-      "screen": "sponsor_class",
-      "sponsor": "University of Chicago"
-    },
-    {
-      "detail": {
-        "intervention_types": [
-          "OTHER",
-          "OTHER"
-        ],
-        "tradeable_types": []
-      },
-      "external_id": "NCT06925594",
-      "reason": "No tradeable intervention type. Found ['OTHER']; a behavioural or dietary trial is not a binary corporate event.",
-      "screen": "intervention_type",
-      "sponsor": "Jiangsu Topcel-KH Pharmaceutical Co., Ltd."
-    },
-    {
-      "detail": {
-        "sponsor": "Fudan University",
-        "sponsor_class": "OTHER"
-      },
-      "external_id": "NCT05954429",
-      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
-      "screen": "sponsor_class",
-      "sponsor": "Fudan University"
-    },
-    {
-      "detail": {
-        "allocation": "NON_RANDOMIZED",
+        "allocation": "RANDOMIZED",
         "enrollment": 45,
-        "enrollment_is_estimated": false,
-        "masking": "NONE",
+        "enrollment_is_estimated": true,
+        "masking": "QUADRUPLE",
         "min_enrollment": 100,
         "primary_purpose": "TREATMENT"
       },
-      "external_id": "NCT06786338",
+      "external_id": "NCT07572396",
       "reason": "Enrollment 45 is below the 100-patient floor for a registrational-scale readout.",
       "screen": "trial_quality",
-      "sponsor": "Suzhou Sanegene Bio Inc."
+      "sponsor": "Amplexd Therapeutics, Inc."
     },
     {
       "detail": {
-        "sponsor": "National Cancer Institute (NCI)",
-        "sponsor_class": "NIH"
+        "sponsor": "Future University in Egypt",
+        "sponsor_class": "OTHER"
       },
-      "external_id": "NCT02923778",
-      "reason": "Sponsor class is NIH, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
+      "external_id": "NCT07889674",
+      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
       "screen": "sponsor_class",
-      "sponsor": "National Cancer Institute (NCI)"
+      "sponsor": "Future University in Egypt"
     },
     {
-      "external_id": "NCT06559306",
+      "detail": {
+        "sponsor": "Guangxi Medical University",
+        "sponsor_class": "OTHER"
+      },
+      "external_id": "NCT05062837",
+      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
+      "screen": "sponsor_class",
+      "sponsor": "Guangxi Medical University"
+    },
+    {
+      "external_id": "NCT06447597",
       "reason": "Sponsor name did not resolve to a listed ticker (private, subsidiary, foreign, or renamed)",
       "screen": "ticker_resolution",
-      "sponsor": "Janssen Research & Development, LLC"
+      "sponsor": "Shanghai Jiaolian Drug Research and Development Co., Ltd"
     },
     {
       "detail": {
@@ -585,6 +499,32 @@
       "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
       "screen": "sponsor_class",
       "sponsor": "Children's Cancer Hospital Egypt 57357"
+    },
+    {
+      "external_id": "NCT07388680",
+      "reason": "Sponsor name did not resolve to a listed ticker (private, subsidiary, foreign, or renamed)",
+      "screen": "ticker_resolution",
+      "sponsor": "Beijing Continent Pharmaceutical Co, Ltd."
+    },
+    {
+      "detail": {
+        "allocation": "NA",
+        "enrollment": 8,
+        "enrollment_is_estimated": true,
+        "masking": "NONE",
+        "min_enrollment": 100,
+        "primary_purpose": "TREATMENT"
+      },
+      "external_id": "NCT06953466",
+      "reason": "Enrollment 8 is below the 100-patient floor for a registrational-scale readout.",
+      "screen": "trial_quality",
+      "sponsor": "Quoin Pharmaceuticals"
+    },
+    {
+      "external_id": "NCT04658862",
+      "reason": "Sponsor name did not resolve to a listed ticker (private, subsidiary, foreign, or renamed)",
+      "screen": "ticker_resolution",
+      "sponsor": "Janssen Research & Development, LLC"
     },
     {
       "detail": {
@@ -598,19 +538,276 @@
     },
     {
       "detail": {
-        "sponsor": "Corewell Health West",
+        "sponsor": "Fundaci\u00f3n para la Investigaci\u00f3n del Hospital Cl\u00ednico de Valencia",
         "sponsor_class": "OTHER"
       },
-      "external_id": "NCT06422273",
+      "external_id": "NCT06578078",
       "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
       "screen": "sponsor_class",
-      "sponsor": "Corewell Health West"
+      "sponsor": "Fundaci\u00f3n para la Investigaci\u00f3n del Hospital Cl\u00ednico de Valencia"
     },
     {
-      "external_id": "NCT06447597",
+      "detail": {
+        "sponsor": "Uppsala University",
+        "sponsor_class": "OTHER"
+      },
+      "external_id": "NCT04722692",
+      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
+      "screen": "sponsor_class",
+      "sponsor": "Uppsala University"
+    },
+    {
+      "detail": {
+        "sponsor": "Qilu Hospital of Shandong University",
+        "sponsor_class": "OTHER"
+      },
+      "external_id": "NCT06678685",
+      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
+      "screen": "sponsor_class",
+      "sponsor": "Qilu Hospital of Shandong University"
+    },
+    {
+      "external_id": "NCT06238843",
       "reason": "Sponsor name did not resolve to a listed ticker (private, subsidiary, foreign, or renamed)",
       "screen": "ticker_resolution",
-      "sponsor": "Shanghai Jiaolian Drug Research and Development Co., Ltd"
+      "sponsor": "Innovent Biologics (Suzhou) Co. Ltd."
+    },
+    {
+      "detail": {
+        "sponsor": "St Vincent's Hospital, Sydney",
+        "sponsor_class": "OTHER"
+      },
+      "external_id": "NCT03522064",
+      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
+      "screen": "sponsor_class",
+      "sponsor": "St Vincent's Hospital, Sydney"
+    },
+    {
+      "detail": {
+        "sponsor": "The Affiliated Nanjing Drum Tower Hospital of Nanjing University Medical School",
+        "sponsor_class": "OTHER"
+      },
+      "external_id": "NCT05768464",
+      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
+      "screen": "sponsor_class",
+      "sponsor": "The Affiliated Nanjing Drum Tower Hospital of Nanjing University Medical School"
+    },
+    {
+      "detail": {
+        "sponsor": "Tang-Du Hospital",
+        "sponsor_class": "OTHER"
+      },
+      "external_id": "NCT06055738",
+      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
+      "screen": "sponsor_class",
+      "sponsor": "Tang-Du Hospital"
+    },
+    {
+      "detail": {
+        "sponsor": "Zhejiang University",
+        "sponsor_class": "OTHER"
+      },
+      "external_id": "NCT04653480",
+      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
+      "screen": "sponsor_class",
+      "sponsor": "Zhejiang University"
+    },
+    {
+      "detail": {
+        "sponsor": "Universidad Nacional Autonoma de Honduras",
+        "sponsor_class": "OTHER"
+      },
+      "external_id": "NCT06164613",
+      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
+      "screen": "sponsor_class",
+      "sponsor": "Universidad Nacional Autonoma de Honduras"
+    },
+    {
+      "detail": {
+        "sponsor": "Tianjin Medical University Second Hospital",
+        "sponsor_class": "OTHER"
+      },
+      "external_id": "NCT05837806",
+      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
+      "screen": "sponsor_class",
+      "sponsor": "Tianjin Medical University Second Hospital"
+    },
+    {
+      "external_id": "NCT07214571",
+      "reason": "Sponsor name did not resolve to a listed ticker (private, subsidiary, foreign, or renamed)",
+      "screen": "ticker_resolution",
+      "sponsor": "Shionogi"
+    },
+    {
+      "external_id": "NCT05227664",
+      "reason": "Sponsor name did not resolve to a listed ticker (private, subsidiary, foreign, or renamed)",
+      "screen": "ticker_resolution",
+      "sponsor": "Akeso"
+    },
+    {
+      "detail": {
+        "sponsor": "Geriatric Hospital of Nanjing Medical University",
+        "sponsor_class": "OTHER"
+      },
+      "external_id": "NCT07786844",
+      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
+      "screen": "sponsor_class",
+      "sponsor": "Geriatric Hospital of Nanjing Medical University"
+    },
+    {
+      "external_id": "NCT06792435",
+      "reason": "Sponsor name did not resolve to a listed ticker (private, subsidiary, foreign, or renamed)",
+      "screen": "ticker_resolution",
+      "sponsor": "Astellas Pharma Global Development, Inc."
+    },
+    {
+      "detail": {
+        "sponsor": "Dana-Farber Cancer Institute",
+        "sponsor_class": "OTHER"
+      },
+      "external_id": "NCT04434040",
+      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
+      "screen": "sponsor_class",
+      "sponsor": "Dana-Farber Cancer Institute"
+    },
+    {
+      "detail": {
+        "sponsor": "Huashan Hospital",
+        "sponsor_class": "OTHER"
+      },
+      "external_id": "NCT07482020",
+      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
+      "screen": "sponsor_class",
+      "sponsor": "Huashan Hospital"
+    },
+    {
+      "detail": {
+        "sponsor": "Henan Cancer Hospital",
+        "sponsor_class": "OTHER_GOV"
+      },
+      "external_id": "NCT05398861",
+      "reason": "Sponsor class is OTHER_GOV, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
+      "screen": "sponsor_class",
+      "sponsor": "Henan Cancer Hospital"
+    },
+    {
+      "external_id": "NCT04344158",
+      "reason": "Sponsor name did not resolve to a listed ticker (private, subsidiary, foreign, or renamed)",
+      "screen": "ticker_resolution",
+      "sponsor": "Chia Tai Tianqing Pharmaceutical Group Co., Ltd."
+    },
+    {
+      "external_id": "NCT06711900",
+      "reason": "Sponsor name did not resolve to a listed ticker (private, subsidiary, foreign, or renamed)",
+      "screen": "ticker_resolution",
+      "sponsor": "Sichuan Kelun-Biotech Biopharmaceutical Co., Ltd."
+    },
+    {
+      "detail": {
+        "sponsor": "Riverside University Health System Medical Center",
+        "sponsor_class": "OTHER"
+      },
+      "external_id": "NCT07221370",
+      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
+      "screen": "sponsor_class",
+      "sponsor": "Riverside University Health System Medical Center"
+    },
+    {
+      "external_id": "NCT06081959",
+      "reason": "Sponsor name did not resolve to a listed ticker (private, subsidiary, foreign, or renamed)",
+      "screen": "ticker_resolution",
+      "sponsor": "Sichuan Kelun-Biotech Biopharmaceutical Co., Ltd."
+    },
+    {
+      "detail": {
+        "cash_usd": 95754000.0,
+        "cik": "0001935979",
+        "note": "",
+        "quarterly_burn_usd": 149918000.0,
+        "runway_months": 1.9,
+        "source": "sec.companyfacts"
+      },
+      "external_id": "NCT06132893",
+      "reason": "Cash runway 1.9 months is below the 6-month floor. An equity offering is likely and would be priced at a discount to market.",
+      "screen": "dilution",
+      "sponsor": "Biohaven Therapeutics Ltd.",
+      "ticker": "BHVN"
+    },
+    {
+      "detail": {
+        "sponsor": "Yehui Tan",
+        "sponsor_class": "OTHER"
+      },
+      "external_id": "NCT06990321",
+      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
+      "screen": "sponsor_class",
+      "sponsor": "Yehui Tan"
+    },
+    {
+      "detail": {
+        "sponsor": "University of Liege",
+        "sponsor_class": "OTHER"
+      },
+      "external_id": "NCT07971171",
+      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
+      "screen": "sponsor_class",
+      "sponsor": "University of Liege"
+    },
+    {
+      "detail": {
+        "sponsor": "City Clinical Oncology Hospital No 1",
+        "sponsor_class": "OTHER_GOV"
+      },
+      "external_id": "NCT06226857",
+      "reason": "Sponsor class is OTHER_GOV, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
+      "screen": "sponsor_class",
+      "sponsor": "City Clinical Oncology Hospital No 1"
+    },
+    {
+      "detail": {
+        "sponsor": "Shanghai Jiao Tong University School of Medicine",
+        "sponsor_class": "OTHER"
+      },
+      "external_id": "NCT03258320",
+      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
+      "screen": "sponsor_class",
+      "sponsor": "Shanghai Jiao Tong University School of Medicine"
+    },
+    {
+      "detail": {
+        "sponsor": "Stanford University",
+        "sponsor_class": "OTHER"
+      },
+      "external_id": "NCT06424834",
+      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
+      "screen": "sponsor_class",
+      "sponsor": "Stanford University"
+    },
+    {
+      "detail": {
+        "sponsor": "Tsai, Chueh-Yi, MD",
+        "sponsor_class": "OTHER"
+      },
+      "external_id": "NCT07496034",
+      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
+      "screen": "sponsor_class",
+      "sponsor": "Tsai, Chueh-Yi, MD"
+    },
+    {
+      "external_id": "NCT05672576",
+      "reason": "Sponsor name did not resolve to a listed ticker (private, subsidiary, foreign, or renamed)",
+      "screen": "ticker_resolution",
+      "sponsor": "Viatris Innovation GmbH"
+    },
+    {
+      "detail": {
+        "sponsor": "Mayo Clinic",
+        "sponsor_class": "OTHER"
+      },
+      "external_id": "NCT05992883",
+      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
+      "screen": "sponsor_class",
+      "sponsor": "Mayo Clinic"
     }
   ]
 }
