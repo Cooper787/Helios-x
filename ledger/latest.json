@@ -1,11 +1,11 @@
 {
   "catalysts_found": 3394,
-  "catalysts_in_window": 321,
+  "catalysts_in_window": 320,
   "dry_run": true,
   "fatal_error": null,
-  "finished_at": "2026-12-06T08:20:39.586520+00:00",
+  "finished_at": "2026-12-07T09:09:25.408628+00:00",
   "healthy": true,
-  "run_id": "2026-12-06-d7151097",
+  "run_id": "2026-12-07-f9b66a72",
   "signals": [
     {
       "catalyst": {
@@ -36,7 +36,7 @@
         ],
         "phase_label": "PHASE3",
         "provenance": {
-          "retrieved_at": "2026-12-06T08:20:32.688619+00:00",
+          "retrieved_at": "2026-12-07T09:09:18.261922+00:00",
           "source": "clinicaltrials.gov",
           "url": "https://clinicaltrials.gov/study/NCT06413433"
         },
@@ -55,7 +55,7 @@
       "decision": "no_action",
       "entry_price": null,
       "exit_by": "2026-12-26",
-      "generated_at": "2026-12-06T08:20:38.297187+00:00",
+      "generated_at": "2026-12-07T09:09:24.394238+00:00",
       "position_value": null,
       "quantity": null,
       "reason": "Passed timing and dilution screens, but no price source is wired up, so position size cannot be computed. Review manually.",
@@ -63,12 +63,12 @@
         {
           "detail": {
             "date_is_estimated": true,
-            "days_to_catalyst": 25,
+            "days_to_catalyst": 24,
             "event_date": "2026-12-31"
           },
           "name": "catalyst_window",
           "passed": true,
-          "reason": "In the entry window at T-25"
+          "reason": "In the entry window at T-24"
         },
         {
           "detail": {
@@ -168,7 +168,7 @@
         ],
         "phase_label": "PHASE2",
         "provenance": {
-          "retrieved_at": "2026-12-06T08:20:31.383463+00:00",
+          "retrieved_at": "2026-12-07T09:09:16.785280+00:00",
           "source": "clinicaltrials.gov",
           "url": "https://clinicaltrials.gov/study/NCT05987332"
         },
@@ -187,7 +187,7 @@
       "decision": "no_action",
       "entry_price": null,
       "exit_by": "2027-01-10",
-      "generated_at": "2026-12-06T08:20:38.936877+00:00",
+      "generated_at": "2026-12-07T09:09:25.023291+00:00",
       "position_value": null,
       "quantity": null,
       "reason": "Passed timing and dilution screens, but no price source is wired up, so position size cannot be computed. Review manually.",
@@ -195,12 +195,12 @@
         {
           "detail": {
             "date_is_estimated": true,
-            "days_to_catalyst": 40,
+            "days_to_catalyst": 39,
             "event_date": "2027-01-15"
           },
           "name": "catalyst_window",
           "passed": true,
-          "reason": "In the entry window at T-40"
+          "reason": "In the entry window at T-39"
         },
         {
           "detail": {
@@ -295,7 +295,7 @@
         ],
         "phase_label": "PHASE3",
         "provenance": {
-          "retrieved_at": "2026-12-06T08:20:32.046942+00:00",
+          "retrieved_at": "2026-12-07T09:09:17.537416+00:00",
           "source": "clinicaltrials.gov",
           "url": "https://clinicaltrials.gov/study/NCT06858839"
         },
@@ -314,7 +314,7 @@
       "decision": "no_action",
       "entry_price": null,
       "exit_by": "2027-01-16",
-      "generated_at": "2026-12-06T08:20:39.586497+00:00",
+      "generated_at": "2026-12-07T09:09:25.408601+00:00",
       "position_value": null,
       "quantity": null,
       "reason": "Passed timing and dilution screens, but no price source is wired up, so position size cannot be computed. Review manually.",
@@ -322,12 +322,12 @@
         {
           "detail": {
             "date_is_estimated": true,
-            "days_to_catalyst": 46,
+            "days_to_catalyst": 45,
             "event_date": "2027-01-21"
           },
           "name": "catalyst_window",
           "passed": true,
-          "reason": "In the entry window at T-46"
+          "reason": "In the entry window at T-45"
         },
         {
           "detail": {
@@ -394,39 +394,29 @@
   ],
   "sources": [
     {
-      "elapsed_ms": 8446,
+      "elapsed_ms": 9041,
       "error": null,
       "name": "clinicaltrials.gov",
       "ok": true,
       "records": 3517
     },
     {
-      "elapsed_ms": 152,
+      "elapsed_ms": 137,
       "error": null,
       "name": "sec.company_tickers",
       "ok": true,
       "records": 6487
     },
     {
-      "elapsed_ms": 1516,
+      "elapsed_ms": 1493,
       "error": null,
       "name": "sec.companyfacts",
       "ok": true,
       "records": 6
     }
   ],
-  "started_at": "2026-12-06T08:20:29.466471+00:00",
+  "started_at": "2026-12-07T09:09:14.729964+00:00",
   "vetoes": [
-    {
-      "detail": {
-        "sponsor": "Khyber Medical College, Peshawar",
-        "sponsor_class": "OTHER"
-      },
-      "external_id": "NCT07073768",
-      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
-      "screen": "sponsor_class",
-      "sponsor": "Khyber Medical College, Peshawar"
-    },
     {
       "detail": {
         "sponsor": "Ain Shams University",
