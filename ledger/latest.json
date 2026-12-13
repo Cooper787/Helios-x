@@ -1,11 +1,11 @@
 {
   "catalysts_found": 3430,
-  "catalysts_in_window": 90,
+  "catalysts_in_window": 81,
   "dry_run": true,
   "fatal_error": null,
-  "finished_at": "2026-12-12T15:09:58.588540+00:00",
+  "finished_at": "2026-12-13T13:57:27.323017+00:00",
   "healthy": true,
-  "run_id": "2026-12-12-545d8750",
+  "run_id": "2026-12-13-42c8d0fa",
   "signals": [
     {
       "catalyst": {
@@ -42,7 +42,7 @@
         ],
         "phase_label": "PHASE2",
         "provenance": {
-          "retrieved_at": "2026-12-12T15:09:51.681762+00:00",
+          "retrieved_at": "2026-12-13T13:57:20.057566+00:00",
           "source": "clinicaltrials.gov",
           "url": "https://clinicaltrials.gov/study/NCT05987332"
         },
@@ -61,7 +61,7 @@
       "decision": "no_action",
       "entry_price": null,
       "exit_by": "2027-01-10",
-      "generated_at": "2026-12-12T15:09:58.336635+00:00",
+      "generated_at": "2026-12-13T13:57:26.743558+00:00",
       "position_value": null,
       "quantity": null,
       "reason": "Passed timing and dilution screens, but no price source is wired up, so position size cannot be computed. Review manually.",
@@ -69,12 +69,12 @@
         {
           "detail": {
             "date_is_estimated": true,
-            "days_to_catalyst": 34,
+            "days_to_catalyst": 33,
             "event_date": "2027-01-15"
           },
           "name": "catalyst_window",
           "passed": true,
-          "reason": "In the entry window at T-34"
+          "reason": "In the entry window at T-33"
         },
         {
           "detail": {
@@ -169,7 +169,7 @@
         ],
         "phase_label": "PHASE3",
         "provenance": {
-          "retrieved_at": "2026-12-12T15:09:50.817744+00:00",
+          "retrieved_at": "2026-12-13T13:57:19.213574+00:00",
           "source": "clinicaltrials.gov",
           "url": "https://clinicaltrials.gov/study/NCT05877963"
         },
@@ -188,7 +188,7 @@
       "decision": "no_action",
       "entry_price": null,
       "exit_by": "2027-01-16",
-      "generated_at": "2026-12-12T15:09:58.418181+00:00",
+      "generated_at": "2026-12-13T13:57:26.887616+00:00",
       "position_value": null,
       "quantity": null,
       "reason": "Passed timing and dilution screens, but no price source is wired up, so position size cannot be computed. Review manually.",
@@ -196,12 +196,12 @@
         {
           "detail": {
             "date_is_estimated": true,
-            "days_to_catalyst": 40,
+            "days_to_catalyst": 39,
             "event_date": "2027-01-21"
           },
           "name": "catalyst_window",
           "passed": true,
-          "reason": "In the entry window at T-40"
+          "reason": "In the entry window at T-39"
         },
         {
           "detail": {
@@ -293,7 +293,7 @@
         ],
         "phase_label": "PHASE3",
         "provenance": {
-          "retrieved_at": "2026-12-12T15:09:52.732593+00:00",
+          "retrieved_at": "2026-12-13T13:57:21.108123+00:00",
           "source": "clinicaltrials.gov",
           "url": "https://clinicaltrials.gov/study/NCT06858839"
         },
@@ -312,7 +312,7 @@
       "decision": "no_action",
       "entry_price": null,
       "exit_by": "2027-01-16",
-      "generated_at": "2026-12-12T15:09:58.588522+00:00",
+      "generated_at": "2026-12-13T13:57:27.322990+00:00",
       "position_value": null,
       "quantity": null,
       "reason": "Passed timing and dilution screens, but no price source is wired up, so position size cannot be computed. Review manually.",
@@ -320,12 +320,12 @@
         {
           "detail": {
             "date_is_estimated": true,
-            "days_to_catalyst": 40,
+            "days_to_catalyst": 39,
             "event_date": "2027-01-21"
           },
           "name": "catalyst_window",
           "passed": true,
-          "reason": "In the entry window at T-40"
+          "reason": "In the entry window at T-39"
         },
         {
           "detail": {
@@ -392,119 +392,29 @@
   ],
   "sources": [
     {
-      "elapsed_ms": 8254,
+      "elapsed_ms": 8178,
       "error": null,
       "name": "clinicaltrials.gov",
       "ok": true,
       "records": 3538
     },
     {
-      "elapsed_ms": 168,
+      "elapsed_ms": 126,
       "error": null,
       "name": "sec.company_tickers",
       "ok": true,
       "records": 6492
     },
     {
-      "elapsed_ms": 765,
+      "elapsed_ms": 1299,
       "error": null,
       "name": "sec.companyfacts",
       "ok": true,
       "records": 5
     }
   ],
-  "started_at": "2026-12-12T15:09:49.395714+00:00",
+  "started_at": "2026-12-13T13:57:17.713334+00:00",
   "vetoes": [
-    {
-      "detail": {
-        "sponsor": "Tanta University",
-        "sponsor_class": "OTHER"
-      },
-      "external_id": "NCT07661758",
-      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
-      "screen": "sponsor_class",
-      "sponsor": "Tanta University"
-    },
-    {
-      "detail": {
-        "sponsor": "Xuzhou Medical University",
-        "sponsor_class": "OTHER"
-      },
-      "external_id": "NCT06196255",
-      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
-      "screen": "sponsor_class",
-      "sponsor": "Xuzhou Medical University"
-    },
-    {
-      "detail": {
-        "sponsor": "National Taiwan University Hospital",
-        "sponsor_class": "OTHER"
-      },
-      "external_id": "NCT06504576",
-      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
-      "screen": "sponsor_class",
-      "sponsor": "National Taiwan University Hospital"
-    },
-    {
-      "detail": {
-        "sponsor": "Angela Y. Jia, MD PhD",
-        "sponsor_class": "OTHER"
-      },
-      "external_id": "NCT06574880",
-      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
-      "screen": "sponsor_class",
-      "sponsor": "Angela Y. Jia, MD PhD"
-    },
-    {
-      "detail": {
-        "sponsor": "National Cancer Institute (NCI)",
-        "sponsor_class": "NIH"
-      },
-      "external_id": "NCT05828082",
-      "reason": "Sponsor class is NIH, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
-      "screen": "sponsor_class",
-      "sponsor": "National Cancer Institute (NCI)"
-    },
-    {
-      "detail": {
-        "sponsor": "Liping Dou",
-        "sponsor_class": "OTHER"
-      },
-      "external_id": "NCT07587840",
-      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
-      "screen": "sponsor_class",
-      "sponsor": "Liping Dou"
-    },
-    {
-      "detail": {
-        "sponsor": "Erin Kirkham",
-        "sponsor_class": "OTHER"
-      },
-      "external_id": "NCT05303987",
-      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
-      "screen": "sponsor_class",
-      "sponsor": "Erin Kirkham"
-    },
-    {
-      "detail": {
-        "sponsor": "University of Kansas Medical Center",
-        "sponsor_class": "OTHER"
-      },
-      "external_id": "NCT04467723",
-      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
-      "screen": "sponsor_class",
-      "sponsor": "University of Kansas Medical Center"
-    },
-    {
-      "detail": {
-        "sponsor": "Fundaci\u00f3n para la Investigaci\u00f3n del Hospital Cl\u00ednico de Valencia",
-        "sponsor_class": "OTHER"
-      },
-      "external_id": "NCT07821333",
-      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
-      "screen": "sponsor_class",
-      "sponsor": "Fundaci\u00f3n para la Investigaci\u00f3n del Hospital Cl\u00ednico de Valencia"
-    },
     {
       "detail": {
         "sponsor": "Jonsson Comprehensive Cancer Center",
