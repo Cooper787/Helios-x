@@ -1,61 +1,61 @@
 {
-  "catalysts_found": 3386,
-  "catalysts_in_window": 85,
+  "catalysts_found": 3375,
+  "catalysts_in_window": 82,
   "dry_run": true,
   "fatal_error": null,
-  "finished_at": "2026-12-14T14:59:03.579866+00:00",
+  "finished_at": "2026-12-15T19:53:35.549915+00:00",
   "healthy": true,
-  "run_id": "2026-12-14-28723f21",
+  "run_id": "2026-12-15-a12c2f8c",
   "signals": [
     {
       "catalyst": {
-        "cik": "0001393434",
+        "cik": "0002023016",
         "conditions": [
-          "Neovascular Age-related Macular Degeneration"
+          "Eczema Atopic Dermatitis",
+          "Eczema",
+          "Atopic Dermatitis"
         ],
         "date_is_estimated": true,
         "design": {
           "allocation": "RANDOMIZED",
-          "enrollment": 825,
+          "enrollment": 190,
           "enrollment_is_estimated": true,
           "masking": "QUADRUPLE",
           "primary_purpose": "TREATMENT"
         },
-        "event_date": "2027-01-08",
-        "event_type": "phase_3_completion",
-        "external_id": "NCT06495918",
+        "event_date": "2027-01-20",
+        "event_type": "phase_2_completion",
+        "external_id": "NCT07355075",
         "intervention_names": [
-          "OTX-TKI",
-          "Aflibercept",
-          "Aflibercept"
+          "GX-03",
+          "Vehicle"
         ],
         "intervention_types": [
-          "DRUG",
-          "DRUG",
-          "DRUG"
+          "COMBINATION_PRODUCT",
+          "OTHER"
         ],
-        "phase_label": "PHASE3",
+        "phase_label": "PHASE2",
         "provenance": {
-          "retrieved_at": "2026-12-14T14:58:58.515566+00:00",
+          "retrieved_at": "2026-12-15T19:53:29.673646+00:00",
           "source": "clinicaltrials.gov",
-          "url": "https://clinicaltrials.gov/study/NCT06495918"
+          "url": "https://clinicaltrials.gov/study/NCT07355075"
         },
-        "sponsor": "Ocular Therapeutix, Inc.",
+        "sponsor": "Turn Therapeutics",
         "sponsor_class": "INDUSTRY",
-        "ticker": "OCUL",
-        "title": "Study to Evaluate the Efficacy and Safety of Intravitreal OTX-TKI (Axitinib Implant) in Subjects With Neovascular Age- Related Macular Degeneration"
+        "ticker": "TTRX",
+        "title": "A Double-Blind, Randomized, Vehicle-Controlled Phase 2 Study to Assess the Efficacy and Safety of GX-03 in Adult Subjects With Moderate to Severe Atopic Dermatitis (Eczema)"
       },
       "caveats": [
         "Primary completion date is when data collection ends, not when results are announced. The real catalyst may land weeks later.",
         "Exit before the readout. A failed trial gaps 40-70% pre-market and a stop order will not protect you.",
         "Event date is the sponsor's estimate and can move without notice.",
         "Market cap unknown, so materiality was not checked. Confirm this readout is large relative to the company before acting.",
-        "Base rates - Phase 3 to filing: 58% (UNVERIFIED); All indications, Phase 1 to approval: 8% (UNVERIFIED). These are unverified approximations shown for context only; they do not affect sizing or selection."
+        "Base rates - Phase 2 to Phase 3: 29% (UNVERIFIED); All indications, Phase 1 to approval: 8% (UNVERIFIED). These are unverified approximations shown for context only; they do not affect sizing or selection."
       ],
       "decision": "no_action",
       "entry_price": null,
-      "exit_by": "2027-01-03",
-      "generated_at": "2026-12-14T14:59:03.206439+00:00",
+      "exit_by": "2027-01-15",
+      "generated_at": "2026-12-15T19:53:34.904683+00:00",
       "position_value": null,
       "quantity": null,
       "reason": "Passed timing and dilution screens, but no price source is wired up, so position size cannot be computed. Review manually.",
@@ -63,16 +63,16 @@
         {
           "detail": {
             "date_is_estimated": true,
-            "days_to_catalyst": 25,
-            "event_date": "2027-01-08"
+            "days_to_catalyst": 36,
+            "event_date": "2027-01-20"
           },
           "name": "catalyst_window",
           "passed": true,
-          "reason": "In the entry window at T-25"
+          "reason": "In the entry window at T-36"
         },
         {
           "detail": {
-            "sponsor": "Ocular Therapeutix, Inc.",
+            "sponsor": "Turn Therapeutics",
             "sponsor_class": "INDUSTRY"
           },
           "name": "sponsor_class",
@@ -82,22 +82,21 @@
         {
           "detail": {
             "intervention_types": [
-              "DRUG",
-              "DRUG",
-              "DRUG"
+              "COMBINATION_PRODUCT",
+              "OTHER"
             ],
             "tradeable_types": [
-              "DRUG"
+              "COMBINATION_PRODUCT"
             ]
           },
           "name": "intervention_type",
           "passed": true,
-          "reason": "Tradeable intervention: DRUG"
+          "reason": "Tradeable intervention: COMBINATION_PRODUCT"
         },
         {
           "detail": {
             "allocation": "RANDOMIZED",
-            "enrollment": 825,
+            "enrollment": 190,
             "enrollment_is_estimated": true,
             "masking": "QUADRUPLE",
             "min_enrollment": 100,
@@ -105,20 +104,20 @@
           },
           "name": "trial_quality",
           "passed": true,
-          "reason": "Enrollment 825 clears the 100 floor (randomised, masked)"
+          "reason": "Enrollment 190 clears the 100 floor (randomised, masked)"
         },
         {
           "detail": {
-            "cash_usd": 530612000.0,
-            "cik": "0001393434",
+            "cash_usd": 9432958.0,
+            "cik": "0002023016",
             "note": "",
-            "quarterly_burn_usd": 65993000.0,
-            "runway_months": 24.1,
+            "quarterly_burn_usd": 1632807.0,
+            "runway_months": 17.3,
             "source": "sec.companyfacts"
           },
           "name": "dilution",
           "passed": true,
-          "reason": "Cash runway 24.1 months clears the 6-month floor"
+          "reason": "Cash runway 17.3 months clears the 6-month floor"
         },
         {
           "detail": {
@@ -131,59 +130,55 @@
         }
       ],
       "stop_loss": null,
-      "ticker": "OCUL"
+      "ticker": "TTRX"
     },
     {
       "catalyst": {
-        "cik": "0000872589",
+        "cik": "0001001316",
         "conditions": [
-          "Melanoma"
+          "Relapsing Multiple Sclerosis"
         ],
         "date_is_estimated": true,
         "design": {
           "allocation": "RANDOMIZED",
-          "enrollment": 1564,
-          "enrollment_is_estimated": false,
-          "masking": "QUADRUPLE",
+          "enrollment": 800,
+          "enrollment_is_estimated": true,
+          "masking": "DOUBLE",
           "primary_purpose": "TREATMENT"
         },
-        "event_date": "2027-01-15",
+        "event_date": "2027-01-21",
         "event_type": "phase_3_completion",
-        "external_id": "NCT05608291",
+        "external_id": "NCT05877963",
         "intervention_names": [
-          "Fianlimab",
-          "Cemiplimab",
-          "Pembrolizumab",
+          "Ublituximab",
           "Placebo"
         ],
         "intervention_types": [
-          "DRUG",
-          "DRUG",
-          "DRUG",
+          "BIOLOGICAL",
           "DRUG"
         ],
         "phase_label": "PHASE3",
         "provenance": {
-          "retrieved_at": "2026-12-14T14:58:58.699692+00:00",
+          "retrieved_at": "2026-12-15T19:53:25.953221+00:00",
           "source": "clinicaltrials.gov",
-          "url": "https://clinicaltrials.gov/study/NCT05608291"
+          "url": "https://clinicaltrials.gov/study/NCT05877963"
         },
-        "sponsor": "Regeneron Pharmaceuticals",
+        "sponsor": "TG Therapeutics, Inc.",
         "sponsor_class": "INDUSTRY",
-        "ticker": "REGN",
-        "title": "A Trial to See if the Combination of Fianlimab With Cemiplimab Works Better Than Pembrolizumab for Preventing or Delaying Melanoma From Coming Back After it Has Been Removed With Surgery"
+        "ticker": "TGTX",
+        "title": "Study to Evaluate Safety, Efficacy and Pharmacokinetics (PK) of a Modified Regimen of Ublituximab"
       },
       "caveats": [
         "Primary completion date is when data collection ends, not when results are announced. The real catalyst may land weeks later.",
         "Exit before the readout. A failed trial gaps 40-70% pre-market and a stop order will not protect you.",
         "Event date is the sponsor's estimate and can move without notice.",
         "Market cap unknown, so materiality was not checked. Confirm this readout is large relative to the company before acting.",
-        "Base rates - Phase 3 to filing: 58% (UNVERIFIED); Oncology, Phase 1 to approval: 5% (UNVERIFIED). These are unverified approximations shown for context only; they do not affect sizing or selection."
+        "Base rates - Phase 3 to filing: 58% (UNVERIFIED); Neurology, Phase 1 to approval: 6% (UNVERIFIED). These are unverified approximations shown for context only; they do not affect sizing or selection."
       ],
       "decision": "no_action",
       "entry_price": null,
-      "exit_by": "2027-01-10",
-      "generated_at": "2026-12-14T14:59:03.373550+00:00",
+      "exit_by": "2027-01-16",
+      "generated_at": "2026-12-15T19:53:35.345424+00:00",
       "position_value": null,
       "quantity": null,
       "reason": "Passed timing and dilution screens, but no price source is wired up, so position size cannot be computed. Review manually.",
@@ -191,16 +186,16 @@
         {
           "detail": {
             "date_is_estimated": true,
-            "days_to_catalyst": 32,
-            "event_date": "2027-01-15"
+            "days_to_catalyst": 37,
+            "event_date": "2027-01-21"
           },
           "name": "catalyst_window",
           "passed": true,
-          "reason": "In the entry window at T-32"
+          "reason": "In the entry window at T-37"
         },
         {
           "detail": {
-            "sponsor": "Regeneron Pharmaceuticals",
+            "sponsor": "TG Therapeutics, Inc.",
             "sponsor_class": "INDUSTRY"
           },
           "name": "sponsor_class",
@@ -210,44 +205,43 @@
         {
           "detail": {
             "intervention_types": [
-              "DRUG",
-              "DRUG",
-              "DRUG",
+              "BIOLOGICAL",
               "DRUG"
             ],
             "tradeable_types": [
+              "BIOLOGICAL",
               "DRUG"
             ]
           },
           "name": "intervention_type",
           "passed": true,
-          "reason": "Tradeable intervention: DRUG"
+          "reason": "Tradeable intervention: BIOLOGICAL, DRUG"
         },
         {
           "detail": {
             "allocation": "RANDOMIZED",
-            "enrollment": 1564,
-            "enrollment_is_estimated": false,
-            "masking": "QUADRUPLE",
+            "enrollment": 800,
+            "enrollment_is_estimated": true,
+            "masking": "DOUBLE",
             "min_enrollment": 100,
             "primary_purpose": "TREATMENT"
           },
           "name": "trial_quality",
           "passed": true,
-          "reason": "Enrollment 1564 clears the 100 floor (randomised, masked)"
+          "reason": "Enrollment 800 clears the 100 floor (randomised, masked)"
         },
         {
           "detail": {
-            "cash_usd": 3659100000.0,
-            "cik": "0000872589",
-            "note": "operating cash flow non-negative",
-            "quarterly_burn_usd": -1078900000.0,
-            "runway_months": "infinite",
+            "cash_usd": 429376000.0,
+            "cik": "0001001316",
+            "note": "",
+            "quarterly_burn_usd": 17894000.0,
+            "runway_months": 72.0,
             "source": "sec.companyfacts"
           },
           "name": "dilution",
           "passed": true,
-          "reason": "Operating cash flow is non-negative; no near-term dilution pressure"
+          "reason": "Cash runway 72.0 months clears the 6-month floor"
         },
         {
           "detail": {
@@ -260,25 +254,25 @@
         }
       ],
       "stop_loss": null,
-      "ticker": "REGN"
+      "ticker": "TGTX"
     },
     {
       "catalyst": {
         "cik": "0000078003",
         "conditions": [
-          "Lower Respiratory Tract Illness"
+          "Respiratory Syncytial Virus (RSV)"
         ],
         "date_is_estimated": true,
         "design": {
           "allocation": "RANDOMIZED",
-          "enrollment": 38861,
-          "enrollment_is_estimated": false,
-          "masking": "TRIPLE",
+          "enrollment": 540,
+          "enrollment_is_estimated": true,
+          "masking": "DOUBLE",
           "primary_purpose": "PREVENTION"
         },
-        "event_date": "2027-01-18",
+        "event_date": "2027-01-25",
         "event_type": "phase_3_completion",
-        "external_id": "NCT05035212",
+        "external_id": "NCT07653100",
         "intervention_names": [
           "RSVpreF",
           "Placebo"
@@ -289,14 +283,14 @@
         ],
         "phase_label": "PHASE3",
         "provenance": {
-          "retrieved_at": "2026-12-14T14:58:57.753950+00:00",
+          "retrieved_at": "2026-12-15T19:53:26.536581+00:00",
           "source": "clinicaltrials.gov",
-          "url": "https://clinicaltrials.gov/study/NCT05035212"
+          "url": "https://clinicaltrials.gov/study/NCT07653100"
         },
         "sponsor": "Pfizer",
         "sponsor_class": "INDUSTRY",
         "ticker": "PFE",
-        "title": "Study to Evaluate the Efficacy, Immunogenicity, and Safety of RSVpreF in Adults."
+        "title": "A Phase 3 Study in India to Describe the Safety and Immunogenicity of RSVpreF"
       },
       "caveats": [
         "Primary completion date is when data collection ends, not when results are announced. The real catalyst may land weeks later.",
@@ -307,8 +301,8 @@
       ],
       "decision": "no_action",
       "entry_price": null,
-      "exit_by": "2027-01-13",
-      "generated_at": "2026-12-14T14:59:03.579833+00:00",
+      "exit_by": "2027-01-20",
+      "generated_at": "2026-12-15T19:53:35.549881+00:00",
       "position_value": null,
       "quantity": null,
       "reason": "Passed timing and dilution screens, but no price source is wired up, so position size cannot be computed. Review manually.",
@@ -316,12 +310,12 @@
         {
           "detail": {
             "date_is_estimated": true,
-            "days_to_catalyst": 35,
-            "event_date": "2027-01-18"
+            "days_to_catalyst": 41,
+            "event_date": "2027-01-25"
           },
           "name": "catalyst_window",
           "passed": true,
-          "reason": "In the entry window at T-35"
+          "reason": "In the entry window at T-41"
         },
         {
           "detail": {
@@ -349,15 +343,15 @@
         {
           "detail": {
             "allocation": "RANDOMIZED",
-            "enrollment": 38861,
-            "enrollment_is_estimated": false,
-            "masking": "TRIPLE",
+            "enrollment": 540,
+            "enrollment_is_estimated": true,
+            "masking": "DOUBLE",
             "min_enrollment": 100,
             "primary_purpose": "PREVENTION"
           },
           "name": "trial_quality",
           "passed": true,
-          "reason": "Enrollment 38861 clears the 100 floor (randomised, masked)"
+          "reason": "Enrollment 540 clears the 100 floor (randomised, masked)"
         },
         {
           "detail": {
@@ -388,29 +382,57 @@
   ],
   "sources": [
     {
-      "elapsed_ms": 7718,
+      "elapsed_ms": 8322,
       "error": null,
       "name": "clinicaltrials.gov",
       "ok": true,
-      "records": 3487
+      "records": 3498
     },
     {
-      "elapsed_ms": 325,
+      "elapsed_ms": 302,
       "error": null,
       "name": "sec.company_tickers",
       "ok": true,
-      "records": 6492
+      "records": 6480
     },
     {
-      "elapsed_ms": 813,
+      "elapsed_ms": 1228,
       "error": null,
       "name": "sec.companyfacts",
       "ok": true,
-      "records": 4
+      "records": 5
     }
   ],
-  "started_at": "2026-12-14T14:58:54.717886+00:00",
+  "started_at": "2026-12-15T19:53:25.692978+00:00",
   "vetoes": [
+    {
+      "external_id": "NCT07243171",
+      "reason": "Sponsor name did not resolve to a listed ticker (private, subsidiary, foreign, or renamed)",
+      "screen": "ticker_resolution",
+      "sponsor": "Hangzhou Sciwind Biosciences Co., Ltd."
+    },
+    {
+      "detail": {
+        "sponsor": "Clinique Neuro-Outaouais",
+        "sponsor_class": "OTHER"
+      },
+      "external_id": "NCT06765161",
+      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
+      "screen": "sponsor_class",
+      "sponsor": "Clinique Neuro-Outaouais"
+    },
+    {
+      "external_id": "NCT06481306",
+      "reason": "Sponsor name did not resolve to a listed ticker (private, subsidiary, foreign, or renamed)",
+      "screen": "ticker_resolution",
+      "sponsor": "Bristol-Myers Squibb"
+    },
+    {
+      "external_id": "NCT07247188",
+      "reason": "Sponsor name did not resolve to a listed ticker (private, subsidiary, foreign, or renamed)",
+      "screen": "ticker_resolution",
+      "sponsor": "Sanofi"
+    },
     {
       "detail": {
         "cash_usd": null,
@@ -427,10 +449,83 @@
       "ticker": "AZN"
     },
     {
-      "external_id": "NCT06951503",
+      "external_id": "NCT07673029",
       "reason": "Sponsor name did not resolve to a listed ticker (private, subsidiary, foreign, or renamed)",
       "screen": "ticker_resolution",
-      "sponsor": "Akeso"
+      "sponsor": "GeneQuantum Healthcare (Suzhou) Co., Ltd."
+    },
+    {
+      "detail": {
+        "cash_usd": null,
+        "cik": "0000901832",
+        "note": "no us-gaap facts present",
+        "quarterly_burn_usd": null,
+        "runway_months": null,
+        "source": "sec.companyfacts"
+      },
+      "external_id": "NCT06417814",
+      "reason": "Cash runway could not be determined (no us-gaap facts present). Vetoing: unknown is not the same as safe.",
+      "screen": "dilution",
+      "sponsor": "AstraZeneca",
+      "ticker": "AZN"
+    },
+    {
+      "detail": {
+        "sponsor": "Assistance Publique - H\u00f4pitaux de Paris",
+        "sponsor_class": "OTHER"
+      },
+      "external_id": "NCT05689879",
+      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
+      "screen": "sponsor_class",
+      "sponsor": "Assistance Publique - H\u00f4pitaux de Paris"
+    },
+    {
+      "external_id": "NCT05609968",
+      "reason": "Sponsor name did not resolve to a listed ticker (private, subsidiary, foreign, or renamed)",
+      "screen": "ticker_resolution",
+      "sponsor": "Merck Sharp & Dohme LLC"
+    },
+    {
+      "external_id": "NCT04644575",
+      "reason": "Sponsor name did not resolve to a listed ticker (private, subsidiary, foreign, or renamed)",
+      "screen": "ticker_resolution",
+      "sponsor": "Bioverativ, a Sanofi company"
+    },
+    {
+      "detail": {
+        "sponsor": "Sun Yat-sen University",
+        "sponsor_class": "OTHER"
+      },
+      "external_id": "NCT07077512",
+      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
+      "screen": "sponsor_class",
+      "sponsor": "Sun Yat-sen University"
+    },
+    {
+      "detail": {
+        "allocation": "NON_RANDOMIZED",
+        "enrollment": 80,
+        "enrollment_is_estimated": true,
+        "masking": "NONE",
+        "min_enrollment": 100,
+        "primary_purpose": "TREATMENT"
+      },
+      "external_id": "NCT05319353",
+      "reason": "Enrollment 80 is below the 100-patient floor for a registrational-scale readout.",
+      "screen": "trial_quality",
+      "sponsor": "Takeda"
+    },
+    {
+      "external_id": "NCT05584670",
+      "reason": "Sponsor name did not resolve to a listed ticker (private, subsidiary, foreign, or renamed)",
+      "screen": "ticker_resolution",
+      "sponsor": "Sanofi"
+    },
+    {
+      "external_id": "NCT06241118",
+      "reason": "Sponsor name did not resolve to a listed ticker (private, subsidiary, foreign, or renamed)",
+      "screen": "ticker_resolution",
+      "sponsor": "Sanofi"
     }
   ]
 }
