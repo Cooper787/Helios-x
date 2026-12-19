@@ -1,272 +1,12 @@
 {
-  "catalysts_found": 3385,
-  "catalysts_in_window": 90,
+  "catalysts_found": 3372,
+  "catalysts_in_window": 77,
   "dry_run": true,
   "fatal_error": null,
-  "finished_at": "2026-12-18T05:59:46.839573+00:00",
+  "finished_at": "2026-12-19T05:48:41.877911+00:00",
   "healthy": true,
-  "run_id": "2026-12-18-cb9e0372",
+  "run_id": "2026-12-19-d0548240",
   "signals": [
-    {
-      "catalyst": {
-        "cik": "0001676725",
-        "conditions": [
-          "Metastatic Uveal Melanoma"
-        ],
-        "date_is_estimated": true,
-        "design": {
-          "allocation": "RANDOMIZED",
-          "enrollment": 420,
-          "enrollment_is_estimated": true,
-          "masking": "NONE",
-          "primary_purpose": "TREATMENT"
-        },
-        "event_date": "2027-01-15",
-        "event_type": "phase_2_completion",
-        "external_id": "NCT05987332",
-        "intervention_names": [
-          "IDE196",
-          "Crizotinib",
-          "Pembrolizumab",
-          "Ipilimumab",
-          "Nivolumab",
-          "Dacarbazine"
-        ],
-        "intervention_types": [
-          "DRUG",
-          "DRUG",
-          "DRUG",
-          "DRUG",
-          "DRUG",
-          "DRUG"
-        ],
-        "phase_label": "PHASE2",
-        "provenance": {
-          "retrieved_at": "2026-12-18T05:59:41.165822+00:00",
-          "source": "clinicaltrials.gov",
-          "url": "https://clinicaltrials.gov/study/NCT05987332"
-        },
-        "sponsor": "IDEAYA Biosciences",
-        "sponsor_class": "INDUSTRY",
-        "ticker": "IDYA",
-        "title": "IDE196 (Darovasertib) in Combination With Crizotinib as First-line Therapy in Metastatic Uveal Melanoma"
-      },
-      "caveats": [
-        "Primary completion date is when data collection ends, not when results are announced. The real catalyst may land weeks later.",
-        "Exit before the readout. A failed trial gaps 40-70% pre-market and a stop order will not protect you.",
-        "Event date is the sponsor's estimate and can move without notice.",
-        "Market cap unknown, so materiality was not checked. Confirm this readout is large relative to the company before acting.",
-        "Base rates - Phase 2 to Phase 3: 29% (UNVERIFIED); Oncology, Phase 1 to approval: 5% (UNVERIFIED). These are unverified approximations shown for context only; they do not affect sizing or selection."
-      ],
-      "decision": "no_action",
-      "entry_price": null,
-      "exit_by": "2027-01-10",
-      "generated_at": "2026-12-18T05:59:46.292251+00:00",
-      "position_value": null,
-      "quantity": null,
-      "reason": "Passed timing and dilution screens, but no price source is wired up, so position size cannot be computed. Review manually.",
-      "screens": [
-        {
-          "detail": {
-            "date_is_estimated": true,
-            "days_to_catalyst": 28,
-            "event_date": "2027-01-15"
-          },
-          "name": "catalyst_window",
-          "passed": true,
-          "reason": "In the entry window at T-28"
-        },
-        {
-          "detail": {
-            "sponsor": "IDEAYA Biosciences",
-            "sponsor_class": "INDUSTRY"
-          },
-          "name": "sponsor_class",
-          "passed": true,
-          "reason": "Industry-sponsored"
-        },
-        {
-          "detail": {
-            "intervention_types": [
-              "DRUG",
-              "DRUG",
-              "DRUG",
-              "DRUG",
-              "DRUG",
-              "DRUG"
-            ],
-            "tradeable_types": [
-              "DRUG"
-            ]
-          },
-          "name": "intervention_type",
-          "passed": true,
-          "reason": "Tradeable intervention: DRUG"
-        },
-        {
-          "detail": {
-            "allocation": "RANDOMIZED",
-            "enrollment": 420,
-            "enrollment_is_estimated": true,
-            "masking": "NONE",
-            "min_enrollment": 100,
-            "primary_purpose": "TREATMENT"
-          },
-          "name": "trial_quality",
-          "passed": true,
-          "reason": "Enrollment 420 clears the 100 floor (open-label)"
-        },
-        {
-          "detail": {
-            "cash_usd": 261452000.0,
-            "cik": "0001676725",
-            "note": "",
-            "quarterly_burn_usd": 75170000.0,
-            "runway_months": 10.4,
-            "source": "sec.companyfacts"
-          },
-          "name": "dilution",
-          "passed": true,
-          "reason": "Cash runway 10.4 months clears the 6-month floor"
-        },
-        {
-          "detail": {
-            "market_cap_usd": null,
-            "max_market_cap_usd": 10000000000.0
-          },
-          "name": "materiality",
-          "passed": true,
-          "reason": "Market cap unavailable (no price source wired), so materiality could not be assessed. A readout at a large-cap sponsor may not move the stock."
-        }
-      ],
-      "stop_loss": null,
-      "ticker": "IDYA"
-    },
-    {
-      "catalyst": {
-        "cik": "0002023016",
-        "conditions": [
-          "Eczema Atopic Dermatitis",
-          "Eczema",
-          "Atopic Dermatitis"
-        ],
-        "date_is_estimated": true,
-        "design": {
-          "allocation": "RANDOMIZED",
-          "enrollment": 190,
-          "enrollment_is_estimated": true,
-          "masking": "QUADRUPLE",
-          "primary_purpose": "TREATMENT"
-        },
-        "event_date": "2027-01-20",
-        "event_type": "phase_2_completion",
-        "external_id": "NCT07355075",
-        "intervention_names": [
-          "GX-03",
-          "Vehicle"
-        ],
-        "intervention_types": [
-          "COMBINATION_PRODUCT",
-          "OTHER"
-        ],
-        "phase_label": "PHASE2",
-        "provenance": {
-          "retrieved_at": "2026-12-18T05:59:38.424827+00:00",
-          "source": "clinicaltrials.gov",
-          "url": "https://clinicaltrials.gov/study/NCT07355075"
-        },
-        "sponsor": "Turn Therapeutics",
-        "sponsor_class": "INDUSTRY",
-        "ticker": "TTRX",
-        "title": "A Double-Blind, Randomized, Vehicle-Controlled Phase 2 Study to Assess the Efficacy and Safety of GX-03 in Adult Subjects With Moderate to Severe Atopic Dermatitis (Eczema)"
-      },
-      "caveats": [
-        "Primary completion date is when data collection ends, not when results are announced. The real catalyst may land weeks later.",
-        "Exit before the readout. A failed trial gaps 40-70% pre-market and a stop order will not protect you.",
-        "Event date is the sponsor's estimate and can move without notice.",
-        "Market cap unknown, so materiality was not checked. Confirm this readout is large relative to the company before acting.",
-        "Base rates - Phase 2 to Phase 3: 29% (UNVERIFIED); All indications, Phase 1 to approval: 8% (UNVERIFIED). These are unverified approximations shown for context only; they do not affect sizing or selection."
-      ],
-      "decision": "no_action",
-      "entry_price": null,
-      "exit_by": "2027-01-15",
-      "generated_at": "2026-12-18T05:59:46.430091+00:00",
-      "position_value": null,
-      "quantity": null,
-      "reason": "Passed timing and dilution screens, but no price source is wired up, so position size cannot be computed. Review manually.",
-      "screens": [
-        {
-          "detail": {
-            "date_is_estimated": true,
-            "days_to_catalyst": 33,
-            "event_date": "2027-01-20"
-          },
-          "name": "catalyst_window",
-          "passed": true,
-          "reason": "In the entry window at T-33"
-        },
-        {
-          "detail": {
-            "sponsor": "Turn Therapeutics",
-            "sponsor_class": "INDUSTRY"
-          },
-          "name": "sponsor_class",
-          "passed": true,
-          "reason": "Industry-sponsored"
-        },
-        {
-          "detail": {
-            "intervention_types": [
-              "COMBINATION_PRODUCT",
-              "OTHER"
-            ],
-            "tradeable_types": [
-              "COMBINATION_PRODUCT"
-            ]
-          },
-          "name": "intervention_type",
-          "passed": true,
-          "reason": "Tradeable intervention: COMBINATION_PRODUCT"
-        },
-        {
-          "detail": {
-            "allocation": "RANDOMIZED",
-            "enrollment": 190,
-            "enrollment_is_estimated": true,
-            "masking": "QUADRUPLE",
-            "min_enrollment": 100,
-            "primary_purpose": "TREATMENT"
-          },
-          "name": "trial_quality",
-          "passed": true,
-          "reason": "Enrollment 190 clears the 100 floor (randomised, masked)"
-        },
-        {
-          "detail": {
-            "cash_usd": 9432958.0,
-            "cik": "0002023016",
-            "note": "",
-            "quarterly_burn_usd": 1632807.0,
-            "runway_months": 17.3,
-            "source": "sec.companyfacts"
-          },
-          "name": "dilution",
-          "passed": true,
-          "reason": "Cash runway 17.3 months clears the 6-month floor"
-        },
-        {
-          "detail": {
-            "market_cap_usd": null,
-            "max_market_cap_usd": 10000000000.0
-          },
-          "name": "materiality",
-          "passed": true,
-          "reason": "Market cap unavailable (no price source wired), so materiality could not be assessed. A readout at a large-cap sponsor may not move the stock."
-        }
-      ],
-      "stop_loss": null,
-      "ticker": "TTRX"
-    },
     {
       "catalyst": {
         "cik": "0001001316",
@@ -294,7 +34,7 @@
         ],
         "phase_label": "PHASE3",
         "provenance": {
-          "retrieved_at": "2026-12-18T05:59:40.934101+00:00",
+          "retrieved_at": "2026-12-19T05:48:32.453987+00:00",
           "source": "clinicaltrials.gov",
           "url": "https://clinicaltrials.gov/study/NCT05877963"
         },
@@ -313,7 +53,7 @@
       "decision": "no_action",
       "entry_price": null,
       "exit_by": "2027-01-16",
-      "generated_at": "2026-12-18T05:59:46.839549+00:00",
+      "generated_at": "2026-12-19T05:48:41.345116+00:00",
       "position_value": null,
       "quantity": null,
       "reason": "Passed timing and dilution screens, but no price source is wired up, so position size cannot be computed. Review manually.",
@@ -321,12 +61,12 @@
         {
           "detail": {
             "date_is_estimated": true,
-            "days_to_catalyst": 34,
+            "days_to_catalyst": 33,
             "event_date": "2027-01-21"
           },
           "name": "catalyst_window",
           "passed": true,
-          "reason": "In the entry window at T-34"
+          "reason": "In the entry window at T-33"
         },
         {
           "detail": {
@@ -390,58 +130,281 @@
       ],
       "stop_loss": null,
       "ticker": "TGTX"
+    },
+    {
+      "catalyst": {
+        "cik": "0000078003",
+        "conditions": [
+          "Respiratory Syncytial Virus (RSV)"
+        ],
+        "date_is_estimated": true,
+        "design": {
+          "allocation": "RANDOMIZED",
+          "enrollment": 540,
+          "enrollment_is_estimated": true,
+          "masking": "DOUBLE",
+          "primary_purpose": "PREVENTION"
+        },
+        "event_date": "2027-01-25",
+        "event_type": "phase_3_completion",
+        "external_id": "NCT07653100",
+        "intervention_names": [
+          "RSVpreF",
+          "Placebo"
+        ],
+        "intervention_types": [
+          "BIOLOGICAL",
+          "BIOLOGICAL"
+        ],
+        "phase_label": "PHASE3",
+        "provenance": {
+          "retrieved_at": "2026-12-19T05:48:34.963233+00:00",
+          "source": "clinicaltrials.gov",
+          "url": "https://clinicaltrials.gov/study/NCT07653100"
+        },
+        "sponsor": "Pfizer",
+        "sponsor_class": "INDUSTRY",
+        "ticker": "PFE",
+        "title": "A Phase 3 Study in India to Describe the Safety and Immunogenicity of RSVpreF"
+      },
+      "caveats": [
+        "Primary completion date is when data collection ends, not when results are announced. The real catalyst may land weeks later.",
+        "Exit before the readout. A failed trial gaps 40-70% pre-market and a stop order will not protect you.",
+        "Event date is the sponsor's estimate and can move without notice.",
+        "Market cap unknown, so materiality was not checked. Confirm this readout is large relative to the company before acting.",
+        "Base rates - Phase 3 to filing: 58% (UNVERIFIED); All indications, Phase 1 to approval: 8% (UNVERIFIED). These are unverified approximations shown for context only; they do not affect sizing or selection."
+      ],
+      "decision": "no_action",
+      "entry_price": null,
+      "exit_by": "2027-01-20",
+      "generated_at": "2026-12-19T05:48:41.547112+00:00",
+      "position_value": null,
+      "quantity": null,
+      "reason": "Passed timing and dilution screens, but no price source is wired up, so position size cannot be computed. Review manually.",
+      "screens": [
+        {
+          "detail": {
+            "date_is_estimated": true,
+            "days_to_catalyst": 37,
+            "event_date": "2027-01-25"
+          },
+          "name": "catalyst_window",
+          "passed": true,
+          "reason": "In the entry window at T-37"
+        },
+        {
+          "detail": {
+            "sponsor": "Pfizer",
+            "sponsor_class": "INDUSTRY"
+          },
+          "name": "sponsor_class",
+          "passed": true,
+          "reason": "Industry-sponsored"
+        },
+        {
+          "detail": {
+            "intervention_types": [
+              "BIOLOGICAL",
+              "BIOLOGICAL"
+            ],
+            "tradeable_types": [
+              "BIOLOGICAL"
+            ]
+          },
+          "name": "intervention_type",
+          "passed": true,
+          "reason": "Tradeable intervention: BIOLOGICAL"
+        },
+        {
+          "detail": {
+            "allocation": "RANDOMIZED",
+            "enrollment": 540,
+            "enrollment_is_estimated": true,
+            "masking": "DOUBLE",
+            "min_enrollment": 100,
+            "primary_purpose": "PREVENTION"
+          },
+          "name": "trial_quality",
+          "passed": true,
+          "reason": "Enrollment 540 clears the 100 floor (randomised, masked)"
+        },
+        {
+          "detail": {
+            "cash_usd": 1824000000.0,
+            "cik": "0000078003",
+            "note": "operating cash flow non-negative",
+            "quarterly_burn_usd": -2615000000.0,
+            "runway_months": "infinite",
+            "source": "sec.companyfacts"
+          },
+          "name": "dilution",
+          "passed": true,
+          "reason": "Operating cash flow is non-negative; no near-term dilution pressure"
+        },
+        {
+          "detail": {
+            "market_cap_usd": null,
+            "max_market_cap_usd": 10000000000.0
+          },
+          "name": "materiality",
+          "passed": true,
+          "reason": "Market cap unavailable (no price source wired), so materiality could not be assessed. A readout at a large-cap sponsor may not move the stock."
+        }
+      ],
+      "stop_loss": null,
+      "ticker": "PFE"
+    },
+    {
+      "catalyst": {
+        "cik": "0001806837",
+        "conditions": [
+          "Diabetic Peripheral Neuropathic Pain"
+        ],
+        "date_is_estimated": true,
+        "design": {
+          "allocation": "NA",
+          "enrollment": 455,
+          "enrollment_is_estimated": false,
+          "masking": "NONE",
+          "primary_purpose": "TREATMENT"
+        },
+        "event_date": "2027-01-25",
+        "event_type": "phase_3_completion",
+        "external_id": "NCT06696443",
+        "intervention_names": [
+          "Suzetrigine"
+        ],
+        "intervention_types": [
+          "DRUG"
+        ],
+        "phase_label": "PHASE3",
+        "provenance": {
+          "retrieved_at": "2026-12-19T05:48:35.995578+00:00",
+          "source": "clinicaltrials.gov",
+          "url": "https://clinicaltrials.gov/study/NCT06696443"
+        },
+        "sponsor": "Vertex Pharmaceuticals Incorporated",
+        "sponsor_class": "INDUSTRY",
+        "ticker": "VERX",
+        "title": "Evaluation of the Long-term Safety and Effectiveness of Suzetrigine (SUZ) in Participants With Painful Diabetic Peripheral Neuropathy (DPN)"
+      },
+      "caveats": [
+        "Primary completion date is when data collection ends, not when results are announced. The real catalyst may land weeks later.",
+        "Exit before the readout. A failed trial gaps 40-70% pre-market and a stop order will not protect you.",
+        "Event date is the sponsor's estimate and can move without notice.",
+        "Market cap unknown, so materiality was not checked. Confirm this readout is large relative to the company before acting.",
+        "Base rates - Phase 3 to filing: 58% (UNVERIFIED); All indications, Phase 1 to approval: 8% (UNVERIFIED). These are unverified approximations shown for context only; they do not affect sizing or selection."
+      ],
+      "decision": "no_action",
+      "entry_price": null,
+      "exit_by": "2027-01-20",
+      "generated_at": "2026-12-19T05:48:41.877887+00:00",
+      "position_value": null,
+      "quantity": null,
+      "reason": "Passed timing and dilution screens, but no price source is wired up, so position size cannot be computed. Review manually.",
+      "screens": [
+        {
+          "detail": {
+            "date_is_estimated": true,
+            "days_to_catalyst": 37,
+            "event_date": "2027-01-25"
+          },
+          "name": "catalyst_window",
+          "passed": true,
+          "reason": "In the entry window at T-37"
+        },
+        {
+          "detail": {
+            "sponsor": "Vertex Pharmaceuticals Incorporated",
+            "sponsor_class": "INDUSTRY"
+          },
+          "name": "sponsor_class",
+          "passed": true,
+          "reason": "Industry-sponsored"
+        },
+        {
+          "detail": {
+            "intervention_types": [
+              "DRUG"
+            ],
+            "tradeable_types": [
+              "DRUG"
+            ]
+          },
+          "name": "intervention_type",
+          "passed": true,
+          "reason": "Tradeable intervention: DRUG"
+        },
+        {
+          "detail": {
+            "allocation": "NA",
+            "enrollment": 455,
+            "enrollment_is_estimated": false,
+            "masking": "NONE",
+            "min_enrollment": 100,
+            "primary_purpose": "TREATMENT"
+          },
+          "name": "trial_quality",
+          "passed": true,
+          "reason": "Enrollment 455 clears the 100 floor (single-arm or non-randomised; open-label)"
+        },
+        {
+          "detail": {
+            "cash_usd": 217797000.0,
+            "cik": "0001806837",
+            "note": "operating cash flow non-negative",
+            "quarterly_burn_usd": -37975000.0,
+            "runway_months": "infinite",
+            "source": "sec.companyfacts"
+          },
+          "name": "dilution",
+          "passed": true,
+          "reason": "Operating cash flow is non-negative; no near-term dilution pressure"
+        },
+        {
+          "detail": {
+            "market_cap_usd": null,
+            "max_market_cap_usd": 10000000000.0
+          },
+          "name": "materiality",
+          "passed": true,
+          "reason": "Market cap unavailable (no price source wired), so materiality could not be assessed. A readout at a large-cap sponsor may not move the stock."
+        }
+      ],
+      "stop_loss": null,
+      "ticker": "VERX"
     }
   ],
   "sources": [
     {
-      "elapsed_ms": 8297,
+      "elapsed_ms": 8343,
       "error": null,
       "name": "clinicaltrials.gov",
       "ok": true,
-      "records": 3501
+      "records": 3514
     },
     {
-      "elapsed_ms": 214,
+      "elapsed_ms": 212,
       "error": null,
       "name": "sec.company_tickers",
       "ok": true,
-      "records": 6477
+      "records": 6476
     },
     {
-      "elapsed_ms": 934,
+      "elapsed_ms": 1117,
       "error": null,
       "name": "sec.companyfacts",
       "ok": true,
-      "records": 4
+      "records": 5
     }
   ],
-  "started_at": "2026-12-18T05:59:37.389308+00:00",
+  "started_at": "2026-12-19T05:48:32.199963+00:00",
   "vetoes": [
     {
       "external_id": "NCT05519085",
       "reason": "Sponsor name did not resolve to a listed ticker (private, subsidiary, foreign, or renamed)",
       "screen": "ticker_resolution",
       "sponsor": "Celgene"
-    },
-    {
-      "detail": {
-        "sponsor": "Cairo University",
-        "sponsor_class": "OTHER"
-      },
-      "external_id": "NCT07798258",
-      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
-      "screen": "sponsor_class",
-      "sponsor": "Cairo University"
-    },
-    {
-      "detail": {
-        "sponsor": "Zheng Yabing",
-        "sponsor_class": "OTHER"
-      },
-      "external_id": "NCT06481956",
-      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
-      "screen": "sponsor_class",
-      "sponsor": "Zheng Yabing"
     },
     {
       "detail": {
@@ -452,21 +415,11 @@
         "runway_months": null,
         "source": "sec.companyfacts"
       },
-      "external_id": "NCT07000123",
+      "external_id": "NCT06417814",
       "reason": "Cash runway could not be determined (no us-gaap facts present). Vetoing: unknown is not the same as safe.",
       "screen": "dilution",
       "sponsor": "AstraZeneca",
       "ticker": "AZN"
-    },
-    {
-      "detail": {
-        "sponsor": "Providence Health & Services",
-        "sponsor_class": "OTHER"
-      },
-      "external_id": "NCT04938609",
-      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
-      "screen": "sponsor_class",
-      "sponsor": "Providence Health & Services"
     },
     {
       "detail": {
@@ -483,34 +436,57 @@
       "sponsor": "Avirmax Biopharma Inc"
     },
     {
-      "external_id": "NCT04199689",
+      "external_id": "NCT04644575",
       "reason": "Sponsor name did not resolve to a listed ticker (private, subsidiary, foreign, or renamed)",
       "screen": "ticker_resolution",
-      "sponsor": "Merck Sharp & Dohme LLC"
+      "sponsor": "Bioverativ, a Sanofi company"
     },
     {
       "detail": {
-        "sponsor": "Rui You",
+        "sponsor": "Odense University Hospital",
         "sponsor_class": "OTHER"
       },
-      "external_id": "NCT07371234",
+      "external_id": "NCT06050577",
       "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
       "screen": "sponsor_class",
-      "sponsor": "Rui You"
+      "sponsor": "Odense University Hospital"
+    },
+    {
+      "external_id": "NCT07102628",
+      "reason": "Sponsor name did not resolve to a listed ticker (private, subsidiary, foreign, or renamed)",
+      "screen": "ticker_resolution",
+      "sponsor": "Novartis Pharmaceuticals"
     },
     {
       "detail": {
-        "allocation": "RANDOMIZED",
-        "enrollment": 68,
-        "enrollment_is_estimated": false,
-        "masking": "NONE",
-        "min_enrollment": 100,
-        "primary_purpose": "TREATMENT"
+        "cash_usd": 30246000.0,
+        "cik": "0001595097",
+        "note": "",
+        "quarterly_burn_usd": 25571000.0,
+        "runway_months": 3.5,
+        "source": "sec.companyfacts"
       },
-      "external_id": "NCT05170204",
-      "reason": "Enrollment 68 is below the 100-patient floor for a registrational-scale readout.",
-      "screen": "trial_quality",
+      "external_id": "NCT06265727",
+      "reason": "Cash runway 3.5 months is below the 6-month floor. An equity offering is likely and would be priced at a discount to market.",
+      "screen": "dilution",
+      "sponsor": "Corbus Pharmaceuticals Inc.",
+      "ticker": "CRBP"
+    },
+    {
+      "external_id": "NCT03148418",
+      "reason": "Sponsor name did not resolve to a listed ticker (private, subsidiary, foreign, or renamed)",
+      "screen": "ticker_resolution",
       "sponsor": "Hoffmann-La Roche"
+    },
+    {
+      "detail": {
+        "sponsor": "Tanta University",
+        "sponsor_class": "OTHER"
+      },
+      "external_id": "NCT07043322",
+      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
+      "screen": "sponsor_class",
+      "sponsor": "Tanta University"
     }
   ]
 }
