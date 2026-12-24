@@ -3,9 +3,9 @@
   "catalysts_in_window": 97,
   "dry_run": true,
   "fatal_error": null,
-  "finished_at": "2026-12-23T06:41:16.855581+00:00",
+  "finished_at": "2026-12-24T06:52:22.672777+00:00",
   "healthy": true,
-  "run_id": "2026-12-23-6bd841b4",
+  "run_id": "2026-12-24-3985af3b",
   "signals": [
     {
       "catalyst": {
@@ -34,7 +34,7 @@
         ],
         "phase_label": "PHASE3",
         "provenance": {
-          "retrieved_at": "2026-12-23T06:41:13.579408+00:00",
+          "retrieved_at": "2026-12-24T06:52:16.203305+00:00",
           "source": "clinicaltrials.gov",
           "url": "https://clinicaltrials.gov/study/NCT05035212"
         },
@@ -53,7 +53,7 @@
       "decision": "no_action",
       "entry_price": null,
       "exit_by": "2027-01-13",
-      "generated_at": "2026-12-23T06:41:16.668547+00:00",
+      "generated_at": "2026-12-24T06:52:22.295394+00:00",
       "position_value": null,
       "quantity": null,
       "reason": "Passed timing and dilution screens, but no price source is wired up, so position size cannot be computed. Review manually.",
@@ -61,12 +61,12 @@
         {
           "detail": {
             "date_is_estimated": true,
-            "days_to_catalyst": 26,
+            "days_to_catalyst": 25,
             "event_date": "2027-01-18"
           },
           "name": "catalyst_window",
           "passed": true,
-          "reason": "In the entry window at T-26"
+          "reason": "In the entry window at T-25"
         },
         {
           "detail": {
@@ -159,7 +159,7 @@
         ],
         "phase_label": "PHASE2",
         "provenance": {
-          "retrieved_at": "2026-12-23T06:41:12.649127+00:00",
+          "retrieved_at": "2026-12-24T06:52:14.500460+00:00",
           "source": "clinicaltrials.gov",
           "url": "https://clinicaltrials.gov/study/NCT07355075"
         },
@@ -178,7 +178,7 @@
       "decision": "no_action",
       "entry_price": null,
       "exit_by": "2027-01-15",
-      "generated_at": "2026-12-23T06:41:16.778209+00:00",
+      "generated_at": "2026-12-24T06:52:22.463298+00:00",
       "position_value": null,
       "quantity": null,
       "reason": "Passed timing and dilution screens, but no price source is wired up, so position size cannot be computed. Review manually.",
@@ -186,12 +186,12 @@
         {
           "detail": {
             "date_is_estimated": true,
-            "days_to_catalyst": 28,
+            "days_to_catalyst": 27,
             "event_date": "2027-01-20"
           },
           "name": "catalyst_window",
           "passed": true,
-          "reason": "In the entry window at T-28"
+          "reason": "In the entry window at T-27"
         },
         {
           "detail": {
@@ -282,7 +282,7 @@
         ],
         "phase_label": "PHASE3",
         "provenance": {
-          "retrieved_at": "2026-12-23T06:41:12.545548+00:00",
+          "retrieved_at": "2026-12-24T06:52:14.276928+00:00",
           "source": "clinicaltrials.gov",
           "url": "https://clinicaltrials.gov/study/NCT06858839"
         },
@@ -301,7 +301,7 @@
       "decision": "no_action",
       "entry_price": null,
       "exit_by": "2027-01-16",
-      "generated_at": "2026-12-23T06:41:16.855548+00:00",
+      "generated_at": "2026-12-24T06:52:22.672761+00:00",
       "position_value": null,
       "quantity": null,
       "reason": "Passed timing and dilution screens, but no price source is wired up, so position size cannot be computed. Review manually.",
@@ -309,12 +309,12 @@
         {
           "detail": {
             "date_is_estimated": true,
-            "days_to_catalyst": 29,
+            "days_to_catalyst": 28,
             "event_date": "2027-01-21"
           },
           "name": "catalyst_window",
           "passed": true,
-          "reason": "In the entry window at T-29"
+          "reason": "In the entry window at T-28"
         },
         {
           "detail": {
@@ -381,45 +381,29 @@
   ],
   "sources": [
     {
-      "elapsed_ms": 4373,
+      "elapsed_ms": 8971,
       "error": null,
       "name": "clinicaltrials.gov",
       "ok": true,
       "records": 3495
     },
     {
-      "elapsed_ms": 171,
+      "elapsed_ms": 178,
       "error": null,
       "name": "sec.company_tickers",
       "ok": true,
-      "records": 6473
+      "records": 6478
     },
     {
-      "elapsed_ms": 554,
+      "elapsed_ms": 782,
       "error": null,
       "name": "sec.companyfacts",
       "ok": true,
       "records": 4
     }
   ],
-  "started_at": "2026-12-23T06:41:11.751257+00:00",
+  "started_at": "2026-12-24T06:52:12.736891+00:00",
   "vetoes": [
-    {
-      "detail": {
-        "sponsor": "Assistance Publique - H\u00f4pitaux de Paris",
-        "sponsor_class": "OTHER"
-      },
-      "external_id": "NCT05689879",
-      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
-      "screen": "sponsor_class",
-      "sponsor": "Assistance Publique - H\u00f4pitaux de Paris"
-    },
-    {
-      "external_id": "NCT05609968",
-      "reason": "Sponsor name did not resolve to a listed ticker (private, subsidiary, foreign, or renamed)",
-      "screen": "ticker_resolution",
-      "sponsor": "Merck Sharp & Dohme LLC"
-    },
     {
       "external_id": "NCT07261644",
       "reason": "Sponsor name did not resolve to a listed ticker (private, subsidiary, foreign, or renamed)",
