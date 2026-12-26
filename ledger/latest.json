@@ -1,11 +1,11 @@
 {
   "catalysts_found": 3378,
-  "catalysts_in_window": 98,
+  "catalysts_in_window": 97,
   "dry_run": true,
   "fatal_error": null,
-  "finished_at": "2026-12-25T07:09:53.678649+00:00",
+  "finished_at": "2026-12-26T06:50:45.063809+00:00",
   "healthy": true,
-  "run_id": "2026-12-25-73063db9",
+  "run_id": "2026-12-26-f64d3f2f",
   "signals": [
     {
       "catalyst": {
@@ -34,7 +34,7 @@
         ],
         "phase_label": "PHASE3",
         "provenance": {
-          "retrieved_at": "2026-12-25T07:09:47.524984+00:00",
+          "retrieved_at": "2026-12-26T06:50:38.225905+00:00",
           "source": "clinicaltrials.gov",
           "url": "https://clinicaltrials.gov/study/NCT05035212"
         },
@@ -53,7 +53,7 @@
       "decision": "no_action",
       "entry_price": null,
       "exit_by": "2027-01-13",
-      "generated_at": "2026-12-25T07:09:53.262204+00:00",
+      "generated_at": "2026-12-26T06:50:44.652956+00:00",
       "position_value": null,
       "quantity": null,
       "reason": "Passed timing and dilution screens, but no price source is wired up, so position size cannot be computed. Review manually.",
@@ -61,12 +61,12 @@
         {
           "detail": {
             "date_is_estimated": true,
-            "days_to_catalyst": 24,
+            "days_to_catalyst": 23,
             "event_date": "2027-01-18"
           },
           "name": "catalyst_window",
           "passed": true,
-          "reason": "In the entry window at T-24"
+          "reason": "In the entry window at T-23"
         },
         {
           "detail": {
@@ -159,7 +159,7 @@
         ],
         "phase_label": "PHASE2",
         "provenance": {
-          "retrieved_at": "2026-12-25T07:09:45.859638+00:00",
+          "retrieved_at": "2026-12-26T06:50:36.473873+00:00",
           "source": "clinicaltrials.gov",
           "url": "https://clinicaltrials.gov/study/NCT07355075"
         },
@@ -178,7 +178,7 @@
       "decision": "no_action",
       "entry_price": null,
       "exit_by": "2027-01-15",
-      "generated_at": "2026-12-25T07:09:53.521427+00:00",
+      "generated_at": "2026-12-26T06:50:44.911657+00:00",
       "position_value": null,
       "quantity": null,
       "reason": "Passed timing and dilution screens, but no price source is wired up, so position size cannot be computed. Review manually.",
@@ -186,12 +186,12 @@
         {
           "detail": {
             "date_is_estimated": true,
-            "days_to_catalyst": 26,
+            "days_to_catalyst": 25,
             "event_date": "2027-01-20"
           },
           "name": "catalyst_window",
           "passed": true,
-          "reason": "In the entry window at T-26"
+          "reason": "In the entry window at T-25"
         },
         {
           "detail": {
@@ -282,7 +282,7 @@
         ],
         "phase_label": "PHASE3",
         "provenance": {
-          "retrieved_at": "2026-12-25T07:09:45.655969+00:00",
+          "retrieved_at": "2026-12-26T06:50:36.259102+00:00",
           "source": "clinicaltrials.gov",
           "url": "https://clinicaltrials.gov/study/NCT06858839"
         },
@@ -301,7 +301,7 @@
       "decision": "no_action",
       "entry_price": null,
       "exit_by": "2027-01-16",
-      "generated_at": "2026-12-25T07:09:53.678616+00:00",
+      "generated_at": "2026-12-26T06:50:45.063783+00:00",
       "position_value": null,
       "quantity": null,
       "reason": "Passed timing and dilution screens, but no price source is wired up, so position size cannot be computed. Review manually.",
@@ -309,12 +309,12 @@
         {
           "detail": {
             "date_is_estimated": true,
-            "days_to_catalyst": 27,
+            "days_to_catalyst": 26,
             "event_date": "2027-01-21"
           },
           "name": "catalyst_window",
           "passed": true,
-          "reason": "In the entry window at T-27"
+          "reason": "In the entry window at T-26"
         },
         {
           "detail": {
@@ -381,45 +381,29 @@
   ],
   "sources": [
     {
-      "elapsed_ms": 8333,
+      "elapsed_ms": 8824,
       "error": null,
       "name": "clinicaltrials.gov",
       "ok": true,
       "records": 3495
     },
     {
-      "elapsed_ms": 200,
+      "elapsed_ms": 647,
       "error": null,
       "name": "sec.company_tickers",
       "ok": true,
       "records": 6478
     },
     {
-      "elapsed_ms": 990,
+      "elapsed_ms": 895,
       "error": null,
       "name": "sec.companyfacts",
       "ok": true,
       "records": 4
     }
   ],
-  "started_at": "2026-12-25T07:09:44.149140+00:00",
+  "started_at": "2026-12-26T06:50:34.692146+00:00",
   "vetoes": [
-    {
-      "external_id": "NCT07261644",
-      "reason": "Sponsor name did not resolve to a listed ticker (private, subsidiary, foreign, or renamed)",
-      "screen": "ticker_resolution",
-      "sponsor": "Sunshine Guojian Pharmaceutical (Shanghai) Co., Ltd."
-    },
-    {
-      "detail": {
-        "sponsor": "University of Pennsylvania",
-        "sponsor_class": "OTHER"
-      },
-      "external_id": "NCT04723810",
-      "reason": "Sponsor class is OTHER, not INDUSTRY. Academic and government trials have no listed sponsor to re-rate.",
-      "screen": "sponsor_class",
-      "sponsor": "University of Pennsylvania"
-    },
     {
       "detail": {
         "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)",
